@@ -101,7 +101,9 @@ public class PlayerInteractor : NetworkBehaviour
     {
         if (!isOwner)
             return;
-        if (PlayerInputBlocker.IsBlocked)
+        var playerControl = GetComponent<PlayerController>();
+        var chess = LivingChessPuzzleManager.Instance;
+        if (PlayerInputBlocker.IsBlocked || (playerControl != null && playerControl.ChessMovementLocked))
         {
             ClearCurrent();
             return;
@@ -112,9 +114,15 @@ public class PlayerInteractor : NetworkBehaviour
 
         // Buttons move through Transform, so queries must see their current collider poses.
         Physics.SyncTransforms();
-        CheckInteractable();
+        bool chessOperator = chess != null && chess.Active && chess.IsOperator(playerControl);
+        CheckInteractable(chessOperator);
 
         if (Keyboard.current == null) return;
+        if (chessOperator)
+        {
+            if (Keyboard.current.eKey.wasPressedThisFrame) current?.Interact();
+            return;
+        }
 
         if (Keyboard.current.qKey.wasPressedThisFrame && carryController != null && carryController.IsCarrying)
         {
@@ -144,12 +152,16 @@ public class PlayerInteractor : NetworkBehaviour
         }
     }
 
-    void CheckInteractable()
+    public bool IsAimingAtChessHourglass() => cam != null
+        && Physics.Raycast(cam.transform.position, cam.transform.forward, out var hit, distance, interactableLayer, QueryTriggerInteraction.Collide)
+        && hit.collider.GetComponentInParent<LivingChessHourglass>() is LivingChessHourglass hourglass && hourglass.CanInteract;
+
+    void CheckInteractable(bool chessOperator)
     {
-        if (cam != null && Physics.Raycast(cam.transform.position, cam.transform.forward, out RaycastHit hit, distance, interactableLayer))
+        if (cam != null && Physics.Raycast(cam.transform.position, cam.transform.forward, out RaycastHit hit, distance, interactableLayer, chessOperator ? QueryTriggerInteraction.Collide : QueryTriggerInteraction.UseGlobal))
         {
             var interactable = hit.collider.GetComponentInParent<IInteractable>();
-            if (interactable != null)
+            if (interactable != null && (!chessOperator || interactable is LivingChessHourglass || interactable is LivingChessTable))
             {
                 if (interactable is IInteractableAvailability availability && !availability.CanInteract)
                 {
@@ -165,6 +177,10 @@ public class PlayerInteractor : NetworkBehaviour
                     // Outline
                     if (interactable is TheatreButton button)
                         button.Highlight(true);
+                    else if (interactable is GlassBridgeChangeSubjectButton subjectButton)
+                        subjectButton.Highlight(true);
+                    else if (interactable is LivingChessHourglass hourglass)
+                        hourglass.Highlight(true);
                     else if (hit.collider.TryGetComponent(out Outline outline))
                     {
                         currentOutline = outline;
@@ -223,6 +239,8 @@ public class PlayerInteractor : NetworkBehaviour
         if (current != null)
         {
             if (current is TheatreButton button && button != null) button.Highlight(false);
+            if (current is GlassBridgeChangeSubjectButton subjectButton && subjectButton != null) subjectButton.Highlight(false);
+            if (current is LivingChessHourglass hourglass && hourglass != null) hourglass.Highlight(false);
             if (gameViewManager != null) gameViewManager.HideView<InteractTextView>();
             current = null;
             currentPrompt = null;

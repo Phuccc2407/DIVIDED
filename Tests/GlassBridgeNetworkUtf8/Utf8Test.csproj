@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType></PropertyGroup>
+<ItemGroup><Reference Include="PurrNet.Runtime"><HintPath>../../Library/ScriptAssemblies/PurrNet.Runtime.dll</HintPath></Reference></ItemGroup>
+</Project>

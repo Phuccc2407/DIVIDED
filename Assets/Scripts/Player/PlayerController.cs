@@ -111,6 +111,14 @@ public class PlayerController : NetworkBehaviour
     private MainGameView mainGameView;
 
     public float StaminaNormalized => maxStamina <= 0f ? 0f : stamina / maxStamina;
+    public Camera ViewCamera => playerCamera;
+    public bool ChessMovementLocked { get; private set; }
+    private bool chessLookLocked;
+    public void SetChessControl(bool lockMovement, bool lockLook)
+    {
+        ChessMovementLocked = lockMovement; chessLookLocked = lockLook;
+        if (lockMovement) { velocity = Vector3.zero; jumpPressed = false; }
+    }
 
     public void TeleportTo(Vector3 position, Quaternion rotation)
     {
@@ -206,7 +214,9 @@ public class PlayerController : NetworkBehaviour
     {
         if (controller == null) return;
 
-        if (PlayerInputBlocker.IsBlocked)
+        var chess = LivingChessPuzzleManager.Instance;
+        if (PlayerInputBlocker.IsBlocked || ChessMovementLocked ||
+            (chess != null && chess.Active && chess.IsPawn(this)))
         {
             stepDistance = airborneTime = 0f;
             UpdateAnimation(0f, controller.isGrounded, 0f);
@@ -317,7 +327,7 @@ public class PlayerController : NetworkBehaviour
 
     private void HandleLook()
     {
-        if (PlayerInputBlocker.IsBlocked)
+        if (PlayerInputBlocker.IsBlocked || chessLookLocked)
             return;
 
         float sensitivity = SettingsManager.Instance != null
@@ -337,6 +347,7 @@ public class PlayerController : NetworkBehaviour
 
     private void HandleWeaponSwitching()
     {
+        if (PlayerInputBlocker.IsBlocked || ChessMovementLocked) return;
         if (Keyboard.current == null || stateMachine == null || weaponStates.Count < 2) return;
         if (Keyboard.current.digit1Key.wasPressedThisFrame)
         {

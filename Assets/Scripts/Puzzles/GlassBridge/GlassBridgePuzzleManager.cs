@@ -14,12 +14,13 @@ public class GlassBridgeRow
 [Serializable]
 public class GlassBridgeQuestion
 {
+    public string id;
     [TextArea] public string question;
     public string correctAnswer;
     public string wrongAnswer;
 }
 
-public enum GlassBridgePhase { Inactive, Waiting, Running, Falling, Completed }
+public enum GlassBridgePhase { Inactive, Waiting, Running, Falling, Completed, SelectingSubject }
 
 public class GlassBridgePuzzleManager : PuzzleBase
 {
@@ -33,6 +34,53 @@ public class GlassBridgePuzzleManager : PuzzleBase
     [SerializeField] private GlassBridgeRow[] rows;
     [SerializeField] private BoxCollider finishZone;
     [SerializeField] private GlassBridgeQuestion[] questions;
+    [Header("Vietnamese subject banks (override the legacy Questions list)")]
+    [SerializeField] private GlassBridgeQuestionSet[] questionSets;
+    [SerializeField] private TMP_FontAsset vietnameseFont;
+    [SerializeField] private Font pickerFont;
+    public GlassBridgeQuestionSet[] QuestionSets => questionSets;
+    public Font PickerFont => pickerFont;
+    public bool SelectionOpen { get; private set; }
+    public int SelectionSession { get; private set; }
+    private GlassBridgePhase displayedState;
+    public bool CanChangeSubject => !solved && (displayedState == GlassBridgePhase.Waiting || displayedState == GlassBridgePhase.Running);
+    private string chooserOwner = "", partnerOwner = "";
+    private int selectedSubject = -1;
+    private GlassBridgeSubjectPicker picker;
+    private GlassBridgeQuestionDeck deck;
+    public bool LocalIsParticipant => FindLocalParticipant() != null;
+    public bool LocalCanChoose
+    {
+        get { var player = FindLocalParticipant(); return player != null && player.owner.ToString() == chooserOwner; }
+    }
+    private PlayerController FindLocalParticipant()
+    {
+        foreach (var player in FindObjectsByType<PlayerController>(FindObjectsSortMode.None))
+            if (player.isOwner && (player.owner.ToString() == chooserOwner || player.owner.ToString() == partnerOwner)) return player;
+        return null;
+    }
+    private TMP_FontAsset runtimeFont;
+    private void Awake()
+    {
+        picker = gameObject.AddComponent<GlassBridgeSubjectPicker>(); picker.manager = this;
+        if (pickerFont != null)
+        {
+            runtimeFont = TMP_FontAsset.CreateFontAsset(pickerFont, 90, 9,
+                UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA, 2048, 2048);
+            runtimeFont.name = "Glass Bridge Vietnamese - Daruma";
+            runtimeFont.isMultiAtlasTexturesEnabled = true;
+            var characters = new System.Text.StringBuilder("Chọn chủ đề câu hỏi để bắt đầu. Cả hai cùng lên cặp kính đầu tiên. CẦU ĐÃ SẬP! Đang bắt đầu lại... ĐÃ VƯỢT QUA CẦU! SẴN SÀNG Hãy đến đích! 0123456789/:!?.,+-=%");
+            var banks = questionSets != null && questionSets.Length > 0 ? questionSets
+                : Resources.LoadAll<GlassBridgeQuestionSet>("GlassBridgeQuestions");
+            foreach (var bank in banks)
+                if (bank != null && bank.questions != null)
+                    foreach (var q in bank.questions)
+                        if (q != null) characters.Append(q.question).Append(q.correctAnswer).Append(q.wrongAnswer);
+            runtimeFont.TryAddCharacters(characters.ToString().Normalize(System.Text.NormalizationForm.FormC), out string missing);
+            if (!string.IsNullOrEmpty(missing)) Debug.LogWarning("Glass bridge font is missing characters: " + missing, this);
+            vietnameseFont = runtimeFont;
+        }
+    }
     [Header("Display")]
     [SerializeField] private TMP_Text questionDisplay;
     [SerializeField] private TMP_Text timerDisplay;
@@ -47,7 +95,6 @@ public class GlassBridgePuzzleManager : PuzzleBase
     private PlayerController[] participants;
     private int activePlayerCount = 2;
     private int[] questionIndices;
-    private readonly List<int> questionDeck = new List<int>();
     private bool[] correctOnRight;
     private bool[] broken;
     private int currentRow;
@@ -90,20 +137,32 @@ public class GlassBridgePuzzleManager : PuzzleBase
         if (levelIndex != bridgeLevelIndex)
         {
             phase = GlassBridgePhase.Inactive;
+            selectedSubject = -1; deck = null; questionIndices = null; SelectionSession++;
+            ShowSubjectSelection(false, chooserOwner, partnerOwner, SelectionSession);
             Publish();
             return;
         }
+        bool keepSubject = phase == GlassBridgePhase.Falling && selectedSubject >= 0;
         phase = GlassBridgePhase.Inactive;
         if (!ValidateSetup()) return;
-        activePlayerCount = Mathf.Clamp(requiredPlayers, 1, 2);
+        activePlayerCount = WaitForPlayersState.PlayerCountOr(Mathf.Clamp(requiredPlayers, 1, 2));
         participants = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        Array.Sort(participants, (a, b) => string.CompareOrdinal(a.owner.ToString(), b.owner.ToString()));
         if (participants.Length != activePlayerCount)
         {
             Debug.LogWarning($"Glass bridge requires {activePlayerCount} spawned player(s), found {participants.Length}. Set Required Players before entering the bridge.", this);
             return;
         }
         solved = false;
-        ResetRound();
+        if (keepSubject) { ResetRound(); return; }
+        selectedSubject = -1; deck = null; questionIndices = null; SelectionSession++;
+        chooserOwner = participants[0].owner.ToString(); partnerOwner = participants.Length > 1 ? participants[1].owner.ToString() : "";
+        if (questionSets != null && questionSets.Length > 0)
+        {
+            broken = new bool[rows.Length * 2 + 2]; remaining = 0; phase = GlassBridgePhase.SelectingSubject;
+            ShowSubjectSelection(true, chooserOwner, partnerOwner, SelectionSession); Publish();
+        }
+        else ResetRound();
     }
 
     private bool ValidateSetup()
@@ -116,6 +175,15 @@ public class GlassBridgePuzzleManager : PuzzleBase
         }
         foreach (var row in rows)
             if (row == null || row.left == null || row.right == null) return false;
+        if (questionSets == null || questionSets.Length == 0)
+            questionSets = Resources.LoadAll<GlassBridgeQuestionSet>("GlassBridgeQuestions");
+        if (questionSets != null && questionSets.Length > 0)
+        {
+            foreach (var set in questionSets)
+                if (set == null || !set.Validate(Mathf.Max(2, rows.Length), out _))
+                { Debug.LogError("Glass bridge: invalid subject bank.", this); return false; }
+            return true;
+        }
         if (questions == null || questions.Length == 0)
             questions = GlassBridgeQuestionBank.CreateDefault();
         foreach (var q in questions)
@@ -136,56 +204,11 @@ public class GlassBridgePuzzleManager : PuzzleBase
 
     private void ResetRound()
     {
-        int[] previous = questionIndices;
-        questionIndices = new int[rows.Length];
+        if (deck == null) deck = new GlassBridgeQuestionDeck(questions.Length, UnityEngine.Random.Range(0, int.MaxValue));
+        questionIndices = deck.Draw(rows.Length);
         correctOnRight = new bool[rows.Length];
         broken = new bool[rows.Length * 2 + 2];
-        // Draw without replacement across retries, not just within one attempt.
-        // Refill when the remaining bank cannot supply a complete bridge.
-        if (questionDeck.Count < rows.Length)
-        {
-            questionDeck.Clear();
-            for (int i = 0; i < questions.Length; i++) questionDeck.Add(i);
-            for (int i = questionDeck.Count - 1; i > 0; i--)
-            {
-                int j = UnityEngine.Random.Range(0, i + 1);
-                (questionDeck[i], questionDeck[j]) = (questionDeck[j], questionDeck[i]);
-            }
-            // With a large bank, avoid the entire previous attempt even at refill.
-            if (previous != null && questions.Length >= rows.Length * 2)
-            {
-                for (int i = 0; i < rows.Length; i++)
-                {
-                    if (Array.IndexOf(previous, questionDeck[i]) < 0) continue;
-                    for (int j = rows.Length; j < questionDeck.Count; j++)
-                    {
-                        if (Array.IndexOf(previous, questionDeck[j]) >= 0) continue;
-                        (questionDeck[i], questionDeck[j]) = (questionDeck[j], questionDeck[i]);
-                        break;
-                    }
-                }
-            }
-        }
-        int[] pool = questionDeck.ToArray();
-        // Avoid the same question at the same row on consecutive attempts.
-        for (int i = 0; previous != null && i < rows.Length; i++)
-        {
-            if (pool[i] != previous[i]) continue;
-            for (int j = 0; j < pool.Length; j++)
-            {
-                if (j == i || pool[j] == previous[i]) continue;
-                if (j < rows.Length && pool[i] == previous[j]) continue;
-                (pool[i], pool[j]) = (pool[j], pool[i]);
-                break;
-            }
-        }
-        for (int i = 0; i < rows.Length; i++)
-        {
-            questionIndices[i] = pool[i];
-            correctOnRight[i] = UnityEngine.Random.value > 0.5f;
-        }
-        questionDeck.Clear();
-        for (int i = rows.Length; i < pool.Length; i++) questionDeck.Add(pool[i]);
+        for (int i = 0; i < rows.Length; i++) correctOnRight[i] = UnityEngine.Random.value > 0.5f;
         currentRow = 0;
         remaining = roundSeconds;
         lastWarningSecond = int.MaxValue;
@@ -200,6 +223,7 @@ public class GlassBridgePuzzleManager : PuzzleBase
             || (activePlayerCount == 2 && participants[1] == null))
         {
             phase = GlassBridgePhase.Inactive;
+            ShowSubjectSelection(false, chooserOwner, partnerOwner, ++SelectionSession);
             Publish();
             return;
         }
@@ -221,6 +245,13 @@ public class GlassBridgePuzzleManager : PuzzleBase
             Fail();
             return;
         }
+        bool beforeStart = phase == GlassBridgePhase.Waiting || phase == GlassBridgePhase.SelectingSubject;
+        if (beforeStart && (InFinish(a) || InFinish(b)))
+        {
+            Fail();
+            return;
+        }
+        if (phase == GlassBridgePhase.SelectingSubject) return;
         if (phase == GlassBridgePhase.Waiting)
         {
             if (OnStart(a) && OnStart(b))
@@ -270,12 +301,18 @@ public class GlassBridgePuzzleManager : PuzzleBase
             : player.transform.position;
     }
 
-    private bool OnStart(Vector3 foot) => startLeft.IsUnder(foot) || startRight.IsUnder(foot);
+    private bool OnStart(Vector3 foot)
+    {
+        const float standingTolerance = .18f;
+        return startLeft.IsUnder(foot, standingTolerance) || startRight.IsUnder(foot, standingTolerance);
+    }
     private bool InFinish(Vector3 foot) => (finishZone.ClosestPoint(foot + Vector3.up * 0.1f)
         - (foot + Vector3.up * 0.1f)).sqrMagnitude < 0.001f;
 
     private void Fail(bool timedOut = false)
     {
+        if (phase == GlassBridgePhase.SelectingSubject)
+            ShowSubjectSelection(false, chooserOwner, partnerOwner, SelectionSession);
         PlayBridgeSound(timedOut ? 4 : 3);
         phase = GlassBridgePhase.Falling;
         remaining = fallSeconds;
@@ -301,8 +338,10 @@ public class GlassBridgePuzzleManager : PuzzleBase
 
     private void Publish()
     {
-        string[] left = new string[rows == null ? 0 : rows.Length];
-        string[] right = new string[left.Length];
+        // PurrNet's plain string serializer stores only 8 bits per character.
+        // Vietnamese must use StringUTF8, including each element of answer arrays.
+        StringUTF8[] left = new StringUTF8[rows == null ? 0 : rows.Length];
+        StringUTF8[] right = new StringUTF8[left.Length];
         string prompt = "";
         if (questionIndices != null && questionIndices.Length == left.Length)
         {
@@ -313,35 +352,100 @@ public class GlassBridgePuzzleManager : PuzzleBase
                 right[i] = correctOnRight[i] ? q.correctAnswer : q.wrongAnswer;
             }
             prompt = currentRow < rows.Length ? $"{currentRow + 1}/{rows.Length}\n{questions[questionIndices[currentRow]].question}"
-                : activePlayerCount == 1 ? "Reach the finish!" : "Both players must reach the finish!";
+                : activePlayerCount == 1 ? "Hãy đến đích!" : "Cả hai người phải cùng đến đích!";
         }
         ApplySnapshot((int)phase, activePlayerCount, remaining, prompt, left, right, broken ?? Array.Empty<bool>());
     }
 
     [ObserversRpc(runLocally: true, bufferLast: true)]
-    private void ApplySnapshot(int state, int playerCount, float seconds, string prompt, string[] left, string[] right, bool[] shattered)
+    private void ApplySnapshot(int state, int playerCount, float seconds, StringUTF8 prompt, StringUTF8[] left, StringUTF8[] right, bool[] shattered)
     {
         var displayedPhase = (GlassBridgePhase)state;
+        displayedState = displayedPhase;
         bool playBreak = hasSnapshot && displayedPhase == GlassBridgePhase.Running;
         hasSnapshot = true;
         if (questionDisplay != null)
             questionDisplay.text = displayedPhase == GlassBridgePhase.Waiting
-                ? (playerCount == 1 ? "Jump onto the first glass pair." : "Both players: jump onto the first glass pair.")
-                : displayedPhase == GlassBridgePhase.Falling ? "BRIDGE COLLAPSED!\nResetting..."
-                : displayedPhase == GlassBridgePhase.Completed ? "BRIDGE COMPLETE!" : prompt;
+                ? (playerCount == 1 ? "Nhảy lên cặp kính đầu tiên để bắt đầu." : "Cả hai cùng lên cặp kính đầu tiên để bắt đầu.")
+                : displayedPhase == GlassBridgePhase.Falling ? "CẦU ĐÃ SẬP!\nĐang bắt đầu lại..."
+                : displayedPhase == GlassBridgePhase.Completed ? "ĐÃ VƯỢT QUA CẦU!"
+                : displayedPhase == GlassBridgePhase.SelectingSubject ? "Chọn chủ đề câu hỏi để bắt đầu." : prompt.value;
+        ApplyVietnameseFont(questionDisplay, vietnameseFont);
+        ApplyVietnameseFont(timerDisplay, vietnameseFont);
         if (timerDisplay != null)
             timerDisplay.text = displayedPhase == GlassBridgePhase.Running ? Mathf.CeilToInt(Mathf.Max(0f, seconds)).ToString()
-                : displayedPhase == GlassBridgePhase.Waiting ? "READY" : "";
+                : displayedPhase == GlassBridgePhase.Waiting ? "SẴN SÀNG" : "";
         if (shattered.Length != left.Length * 2 + 2) return;
         startLeft.SetBroken(shattered[0], playBreak);
         startRight.SetBroken(shattered[1], playBreak);
+        // Keep the question panes visible, but only let them support players once the round starts.
+        bool supportEnabled = displayedPhase == GlassBridgePhase.Running || displayedPhase == GlassBridgePhase.Completed;
         for (int i = 0; i < left.Length; i++)
         {
-            rows[i].left.ShowAnswer(left[i]);
-            rows[i].right.ShowAnswer(right[i]);
-            rows[i].left.SetBroken(shattered[2 + i * 2], playBreak);
-            rows[i].right.SetBroken(shattered[3 + i * 2], playBreak);
+            rows[i].left.ShowAnswer(left[i].value);
+            rows[i].right.ShowAnswer(right[i].value);
+            rows[i].left.SetAnswerFont(vietnameseFont);
+            rows[i].right.SetAnswerFont(vietnameseFont);
+            rows[i].left.SetBroken(shattered[2 + i * 2], playBreak, supportEnabled);
+            rows[i].right.SetBroken(shattered[3 + i * 2], playBreak, supportEnabled);
         }
     }
+
+    public static void ApplyVietnameseFont(TMP_Text label, TMP_FontAsset font)
+    {
+        if (label == null || font == null) return;
+        label.font = font;
+        label.fontSharedMaterial = font.material;
+        if (!string.IsNullOrEmpty(label.text)) label.text = label.text.Normalize(System.Text.NormalizationForm.FormC);
+    }
+
+    [ObserversRpc(runLocally: true, bufferLast: true)]
+    private void ShowSubjectSelection(bool show, string chooser, string partner, int session)
+    {
+        SelectionOpen = show; chooserOwner = chooser; partnerOwner = partner; SelectionSession = session;
+        if (!show && picker != null) picker.Release();
+    }
+    [ServerRpc(requireOwnership: false)]
+    public void RequestSubject(int index, int session, RPCInfo info = default)
+    {
+        if (!isServer || phase != GlassBridgePhase.SelectingSubject || session != SelectionSession
+            || levelSelectionManager.CurrentLevelIndex != bridgeLevelIndex || participants == null || participants.Length == 0
+            || participants[0] == null || participants[0].owner != info.sender || index < 0 || index >= questionSets.Length) return;
+        var set = questionSets[index];
+        if (set == null || !set.Validate(Mathf.Max(2, rows.Length), out _)) return;
+        selectedSubject = index; questions = set.questions; questionIndices = null;
+        deck = new GlassBridgeQuestionDeck(questions.Length, UnityEngine.Random.Range(0, int.MaxValue));
+        ResetRound(); ShowSubjectSelection(false, chooserOwner, partnerOwner, SelectionSession);
+    }
+    [ServerRpc(requireOwnership: false)]
+    public void RequestChangeSubject(int session, RPCInfo info = default)
+    {
+        if (!isServer || solved || session != SelectionSession || levelSelectionManager.CurrentLevelIndex != bridgeLevelIndex
+            || (phase != GlassBridgePhase.Waiting && phase != GlassBridgePhase.Running) || participants == null) return;
+        foreach (var player in participants)
+        {
+            if (player == null || player.owner != info.sender) continue;
+            var interactor = player.GetComponent<PlayerInteractor>();
+            if (interactor == null) return;
+            foreach (var button in FindObjectsByType<GlassBridgeChangeSubjectButton>(FindObjectsSortMode.None))
+                if (button.Puzzle == this && button.CanInteract && button.IsWithinReach(interactor.InteractionOrigin))
+                {
+                    // Restart teleports both players to safety before the new selection opens.
+                    phase = GlassBridgePhase.Inactive; selectedSubject = -1; deck = null;
+                    levelSelectionManager.RestartLevel(bridgeLevelIndex);
+                    return;
+                }
+        }
+    }
+    [ServerRpc(requireOwnership: false)]
+    public void RequestPickerReturn(int session, RPCInfo info = default)
+    {
+        if (!isServer || phase != GlassBridgePhase.SelectingSubject || session != SelectionSession
+            || levelSelectionManager.CurrentLevelIndex != bridgeLevelIndex || participants == null) return;
+        foreach (var player in participants)
+            if (player != null && player.owner == info.sender) { levelSelectionManager.ReturnPlayersToHub(); return; }
+    }
+    protected override void OnDestroy()
+    { if (picker != null) picker.Release(); if (runtimeFont != null) Destroy(runtimeFont); base.OnDestroy(); }
 
 }

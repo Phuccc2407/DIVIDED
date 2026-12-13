@@ -1,0 +1,820 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fdd866ef8d0558aa259678970231f86, type: 3}
+  m_Name: Literature
+  m_EditorClassIdentifier: Assembly-CSharp::GlassBridgeQuestionSet
+  subjectId: literature
+  title: "Văn học"
+  description: "Tác giả, tác phẩm và kiến thức ngữ văn"
+  referenceUrls:
+  - "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/all/"
+  questions:
+  - id: literature-001
+    question: "Trong Tắt đèn, chị Dậu phải xoay xở nộp khoản gì?"
+    correctAnswer: "Sưu thuế"
+    wrongAnswer: "Học phí đại học"
+  - id: literature-002
+    question: "Trong Lão Hạc, con chó được gọi thân mật là gì?"
+    correctAnswer: "Cậu Vàng"
+    wrongAnswer: "Cậu Bạc"
+  - id: literature-003
+    question: "Lão Hạc nhờ ông giáo trông nom tài sản nào cho con?"
+    correctAnswer: "Mảnh vườn"
+    wrongAnswer: "Chiếc tàu biển"
+  - id: literature-004
+    question: "Người con trai của lão Hạc đi làm ở đâu?"
+    correctAnswer: "Đồn điền cao su"
+    wrongAnswer: "Một trạm khí tượng"
+  - id: literature-005
+    question: "Trong Chí Phèo, món ăn Thị Nở mang đến là gì?"
+    correctAnswer: "Cháo hành"
+    wrongAnswer: "Bánh chưng"
+  - id: literature-006
+    question: "Chí Phèo sống ở ngôi làng nào?"
+    correctAnswer: "Vũ Đại"
+    wrongAnswer: "Đông Xá"
+  - id: literature-007
+    question: "Trong Chữ người tử tù, Huấn Cao có tài gì nổi bật?"
+    correctAnswer: "Viết chữ đẹp"
+    wrongAnswer: "Đóng tàu"
+  - id: literature-008
+    question: "Cảnh cho chữ trong Chữ người tử tù diễn ra ở đâu?"
+    correctAnswer: "Nhà tù"
+    wrongAnswer: "Cung điện"
+  - id: literature-009
+    question: "Trong Hai đứa trẻ, Liên và An thường chờ điều gì về đêm?"
+    correctAnswer: "Chuyến tàu đi qua"
+    wrongAnswer: "Đoàn thuyền đánh cá"
+  - id: literature-010
+    question: "Không gian chính trong Hai đứa trẻ là nơi nào?"
+    correctAnswer: "Phố huyện nghèo"
+    wrongAnswer: "Kinh thành tráng lệ"
+  - id: literature-011
+    question: "Trong Vợ nhặt, Tràng làm nghề gì?"
+    correctAnswer: "Kéo xe bò thuê"
+    wrongAnswer: "Dạy học"
+  - id: literature-012
+    question: "Câu chuyện Vợ nhặt diễn ra trong hoàn cảnh nào?"
+    correctAnswer: "Nạn đói"
+    wrongAnswer: "Mùa hội đua thuyền"
+  - id: literature-013
+    question: "Trong Vợ nhặt, bà cụ Tứ là mẹ của ai?"
+    correctAnswer: "Tràng"
+    wrongAnswer: "A Phủ"
+  - id: literature-014
+    question: "Trong Vợ chồng A Phủ, Mị cắt dây trói cứu ai?"
+    correctAnswer: "A Phủ"
+    wrongAnswer: "Ông Hai"
+  - id: literature-015
+    question: "Mị và A Phủ bỏ trốn khỏi nơi nào?"
+    correctAnswer: "Hồng Ngài"
+    wrongAnswer: "Làng Vũ Đại"
+  - id: literature-016
+    question: "Trong Rừng xà nu, loài cây nào gắn với sức sống của dân làng?"
+    correctAnswer: "Xà nu"
+    wrongAnswer: "Dừa"
+  - id: literature-017
+    question: "Trong Chiếc lược ngà, ông Sáu và bé Thu có quan hệ gì?"
+    correctAnswer: "Cha con"
+    wrongAnswer: "Anh em"
+  - id: literature-018
+    question: "Bé Thu ban đầu không nhận cha vì điều gì trên khuôn mặt ông?"
+    correctAnswer: "Vết thẹo"
+    wrongAnswer: "Chiếc kính"
+  - id: literature-019
+    question: "Trong Lặng lẽ Sa Pa, anh thanh niên làm công việc gì?"
+    correctAnswer: "Khí tượng kiêm vật lý địa cầu"
+    wrongAnswer: "Lái tàu hỏa"
+  - id: literature-020
+    question: "Anh thanh niên trong Lặng lẽ Sa Pa sống và làm việc ở đâu?"
+    correctAnswer: "Trên núi cao"
+    wrongAnswer: "Giữa sa mạc"
+  - id: literature-021
+    question: "Trong Làng, ông Hai đau khổ khi nghe tin gì?"
+    correctAnswer: "Làng mình theo giặc"
+    wrongAnswer: "Làng tổ chức hội"
+  - id: literature-022
+    question: "Tình yêu làng của ông Hai gắn với tình cảm lớn hơn nào?"
+    correctAnswer: "Lòng yêu nước"
+    wrongAnswer: "Mong muốn làm vua"
+  - id: literature-023
+    question: "Trong Bến quê, Nhĩ khao khát được đặt chân đến đâu?"
+    correctAnswer: "Bãi bồi bên kia sông"
+    wrongAnswer: "Một hành tinh khác"
+  - id: literature-024
+    question: "Trong Chiếc thuyền ngoài xa, Phùng làm nghề gì?"
+    correctAnswer: "Nhiếp ảnh"
+    wrongAnswer: "Thợ mỏ"
+  - id: literature-025
+    question: "Trong Dế Mèn phiêu lưu ký, Dế Mèn thuộc loài vật nào?"
+    correctAnswer: "Dế"
+    wrongAnswer: "Kiến"
+  - id: literature-026
+    question: "Cái chết của Dế Choắt khiến Dế Mèn rút ra bài học về điều gì?"
+    correctAnswer: "Thói kiêu căng, xốc nổi"
+    wrongAnswer: "Cách tích trữ vàng"
+  - id: literature-027
+    question: "Trong Truyện Kiều, Thúy Kiều có người em gái tên gì?"
+    correctAnswer: "Thúy Vân"
+    wrongAnswer: "Nguyệt Nga"
+  - id: literature-028
+    question: "Trong Truyện Kiều, Kiều bán mình để làm gì?"
+    correctAnswer: "Chuộc cha"
+    wrongAnswer: "Mua cung điện"
+  - id: literature-029
+    question: "Từ Hải trong Truyện Kiều được khắc họa nổi bật như hình tượng nào?"
+    correctAnswer: "Người anh hùng"
+    wrongAnswer: "Đứa trẻ chăn trâu"
+  - id: literature-030
+    question: "Trong Lục Vân Tiên, Vân Tiên cứu Nguyệt Nga khỏi ai?"
+    correctAnswer: "Bọn cướp"
+    wrongAnswer: "Đàn cá mập"
+  - id: literature-031
+    question: "Trong Đồng chí, tình cảm trung tâm là giữa những ai?"
+    correctAnswer: "Những người lính"
+    wrongAnswer: "Những thương nhân"
+  - id: literature-032
+    question: "Hình ảnh Đầu súng trăng treo gắn với bài thơ nào?"
+    correctAnswer: "Đồng chí"
+    wrongAnswer: "Bếp lửa"
+  - id: literature-033
+    question: "Trong Bài thơ về tiểu đội xe không kính, xe bị mất bộ phận nào?"
+    correctAnswer: "Kính"
+    wrongAnswer: "Toàn bộ bánh xe"
+  - id: literature-034
+    question: "Những chiếc xe không kính chủ yếu gợi hoàn cảnh nào?"
+    correctAnswer: "Chiến tranh ác liệt"
+    wrongAnswer: "Du lịch nghỉ dưỡng"
+  - id: literature-035
+    question: "Trong Bếp lửa, người cháu nhớ về ai?"
+    correctAnswer: "Bà"
+    wrongAnswer: "Người lái tàu"
+  - id: literature-036
+    question: "Hình ảnh bếp lửa trong bài thơ cùng tên gắn với điều gì?"
+    correctAnswer: "Tình bà cháu"
+    wrongAnswer: "Cuộc đua xe"
+  - id: literature-037
+    question: "Trong Ánh trăng, hình ảnh trung tâm nhắc nhở con người về điều gì?"
+    correctAnswer: "Lòng biết ơn quá khứ"
+    wrongAnswer: "Cách xây nhà"
+  - id: literature-038
+    question: "Trong Đoàn thuyền đánh cá, đoàn thuyền ra khơi vào lúc nào?"
+    correctAnswer: "Hoàng hôn"
+    wrongAnswer: "Giữa trưa"
+  - id: literature-039
+    question: "Trong Đoàn thuyền đánh cá, công việc chính là gì?"
+    correctAnswer: "Đánh cá trên biển"
+    wrongAnswer: "Trồng lúa"
+  - id: literature-040
+    question: "Trong Sang thu, hương vị nào báo hiệu mùa thu?"
+    correctAnswer: "Hương ổi"
+    wrongAnswer: "Hương cà phê"
+  - id: literature-041
+    question: "Trong Viếng lăng Bác, nhà thơ đến thăm nơi nào?"
+    correctAnswer: "Lăng Chủ tịch Hồ Chí Minh"
+    wrongAnswer: "Cố đô Hoa Lư"
+  - id: literature-042
+    question: "Trong Mùa xuân nho nhỏ, khát vọng nổi bật là gì?"
+    correctAnswer: "Cống hiến cho đời"
+    wrongAnswer: "Sống ích kỷ"
+  - id: literature-043
+    question: "Trong Nói với con, ai đang tâm tình với con?"
+    correctAnswer: "Người cha"
+    wrongAnswer: "Người bán hàng"
+  - id: literature-044
+    question: "Trong Tây Tiến, hình tượng trung tâm là ai?"
+    correctAnswer: "Người lính"
+    wrongAnswer: "Người đánh cá"
+  - id: literature-045
+    question: "Trong Sóng, hình tượng sóng song hành với ai?"
+    correctAnswer: "Em"
+    wrongAnswer: "Người thợ rèn"
+  - id: literature-046
+    question: "Trong Việt Bắc, cặp đại từ nào thường dùng để đối đáp?"
+    correctAnswer: "Mình - ta"
+    wrongAnswer: "Hắn - chúng nó"
+  - id: literature-047
+    question: "Trong Tấm Cám, ai thường hiện lên giúp Tấm?"
+    correctAnswer: "Bụt"
+    wrongAnswer: "Thủy Tinh"
+  - id: literature-048
+    question: "Trong Tấm Cám, Tấm làm mất vật gì khi đi hội?"
+    correctAnswer: "Chiếc hài"
+    wrongAnswer: "Thanh kiếm"
+  - id: literature-049
+    question: "Trong Thạch Sanh, nhân vật phản diện thường lừa Thạch Sanh là ai?"
+    correctAnswer: "Lý Thông"
+    wrongAnswer: "Sơn Tinh"
+  - id: literature-050
+    question: "Trong Thạch Sanh, niêu cơm thần có đặc điểm gì?"
+    correctAnswer: "Ăn mãi không hết"
+    wrongAnswer: "Biến thành đá ngay lập tức"
+  - id: literature-051
+    question: "Trong Sự tích Hồ Gươm, ai nhận được gươm thần?"
+    correctAnswer: "Lê Lợi"
+    wrongAnswer: "Thánh Gióng"
+  - id: literature-052
+    question: "Trong Sự tích Hồ Gươm, con vật nào nhận lại gươm?"
+    correctAnswer: "Rùa Vàng"
+    wrongAnswer: "Chim phượng"
+  - id: literature-053
+    question: "Trong Sơn Tinh, Thủy Tinh, hai vị thần cùng muốn cưới ai?"
+    correctAnswer: "Mị Nương"
+    wrongAnswer: "Thúy Kiều"
+  - id: literature-054
+    question: "Trong Thánh Gióng, Gióng lớn nhanh khi đất nước gặp chuyện gì?"
+    correctAnswer: "Giặc ngoại xâm"
+    wrongAnswer: "Mất mùa trái cây"
+  - id: literature-055
+    question: "Trong Cây tre trăm đốt, câu thần chú quen thuộc là gì?"
+    correctAnswer: "Khắc nhập, khắc xuất"
+    wrongAnswer: "Vừng ơi, mở ra"
+  - id: literature-056
+    question: "Trong Em bé thông minh, nhân vật chính nổi bật nhờ điều gì?"
+    correctAnswer: "Trí thông minh"
+    wrongAnswer: "Sức mạnh phép thuật"
+  - id: literature-057
+    question: "Trong Đeo nhạc cho mèo, khó khăn lớn nhất của bầy chuột là gì?"
+    correctAnswer: "Không ai dám thực hiện kế hoạch"
+    wrongAnswer: "Không tìm được thức ăn"
+  - id: literature-058
+    question: "Trong Rùa và Thỏ, vì sao Thỏ thua cuộc?"
+    correctAnswer: "Chủ quan và ngủ quên"
+    wrongAnswer: "Không biết đường đi"
+  - id: literature-059
+    question: "Truyện Chân, Tay, Tai, Mắt, Miệng đề cao điều gì?"
+    correctAnswer: "Sự hợp tác"
+    wrongAnswer: "Sự chia rẽ"
+  - id: literature-060
+    question: "Trong Đẽo cày giữa đường, người thợ liên tục thay đổi vì điều gì?"
+    correctAnswer: "Nghe theo mọi lời góp ý"
+    wrongAnswer: "Làm đúng một bản vẽ cố định"
+  - id: literature-061
+    question: "Trong Ông lão đánh cá và con cá vàng, ai liên tục đòi hỏi thêm?"
+    correctAnswer: "Bà vợ"
+    wrongAnswer: "Ông lão"
+  - id: literature-062
+    question: "Kết cục của bà vợ trong Ông lão đánh cá và con cá vàng nhắc về điều gì?"
+    correctAnswer: "Hậu quả của lòng tham"
+    wrongAnswer: "Lợi ích của sự tham lam"
+  - id: literature-063
+    question: "Trong Cô bé bán diêm, cô bé dùng vật gì để sưởi ấm?"
+    correctAnswer: "Những que diêm"
+    wrongAnswer: "Một lò sưởi lớn"
+  - id: literature-064
+    question: "Trong Cô bé bán diêm, cô bé mong được gặp lại ai?"
+    correctAnswer: "Bà"
+    wrongAnswer: "Thuyền trưởng Nemo"
+  - id: literature-065
+    question: "Trong Hoàng tử bé, nhân vật chính chăm sóc loài hoa nào?"
+    correctAnswer: "Hoa hồng"
+    wrongAnswer: "Hoa hướng dương"
+  - id: literature-066
+    question: "Trong Don Quixote, nhân vật chính nhầm thứ gì thành những gã khổng lồ?"
+    correctAnswer: "Cối xay gió"
+    wrongAnswer: "Tàu ngầm"
+  - id: literature-067
+    question: "Trong Hai vạn dặm dưới biển, Nautilus là phương tiện gì?"
+    correctAnswer: "Tàu ngầm"
+    wrongAnswer: "Khinh khí cầu"
+  - id: literature-068
+    question: "Trong Robinson Crusoe, nhân vật chính phải sống ở đâu sau tai nạn?"
+    correctAnswer: "Đảo hoang"
+    wrongAnswer: "Trạm vũ trụ"
+  - id: literature-069
+    question: "Trong Pinocchio, điều gì thường xảy ra khi cậu nói dối?"
+    correctAnswer: "Mũi dài ra"
+    wrongAnswer: "Tóc chuyển thành vàng"
+  - id: literature-070
+    question: "Trong Romeo và Juliet, mối quan hệ giữa hai nhân vật chính là gì?"
+    correctAnswer: "Tình yêu"
+    wrongAnswer: "Quan hệ thầy trò"
+  - id: literature-071
+    question: "Chi tiết được lặp lại nhiều lần trong truyện có thể giúp làm nổi bật điều gì?"
+    correctAnswer: "Chủ đề và ý nghĩa"
+    wrongAnswer: "Số trang in"
+  - id: literature-072
+    question: "Kết thúc mở thường để lại cho người đọc điều gì?"
+    correctAnswer: "Khoảng trống để suy ngẫm"
+    wrongAnswer: "Một đáp án duy nhất cho mọi chi tiết"
+  - id: literature-073
+    question: "Nhan đề tác phẩm thường giúp gợi mở điều gì?"
+    correctAnswer: "Nội dung hoặc hình tượng trung tâm"
+    wrongAnswer: "Giá bán cố định"
+  - id: literature-074
+    question: "Trong một truyện, bối cảnh thường bao gồm những yếu tố nào?"
+    correctAnswer: "Không gian và thời gian"
+    wrongAnswer: "Chỉ số trang"
+  - id: literature-075
+    question: "Đọc hiểu nhân vật nên dựa vào những yếu tố nào?"
+    correctAnswer: "Hành động, lời nói và suy nghĩ"
+    wrongAnswer: "Chỉ màu bìa sách"
+  - id: literature-076
+    question: "Ai là tác giả của Tiếng thu?"
+    correctAnswer: "Lưu Trọng Lư"
+    wrongAnswer: "Thế Lữ"
+  - id: literature-077
+    question: "Ai là tác giả của Nhớ rừng?"
+    correctAnswer: "Thế Lữ"
+    wrongAnswer: "Tản Đà"
+  - id: literature-078
+    question: "Ai là tác giả của Tương tư?"
+    correctAnswer: "Nguyễn Bính"
+    wrongAnswer: "Huy Cận"
+  - id: literature-079
+    question: "Ai là tác giả của Ông đồ?"
+    correctAnswer: "Vũ Đình Liên"
+    wrongAnswer: "Nguyễn Khuyến"
+  - id: literature-080
+    question: "Bài thơ Quê hương viết về làng chài, mở đầu bằng câu Làng tôi ở vốn làm nghề chài lưới, là của ai?"
+    correctAnswer: "Tế Hanh"
+    wrongAnswer: "Nguyễn Duy"
+  - id: literature-081
+    question: "Ai là tác giả của Romeo và Juliet?"
+    correctAnswer: "William Shakespeare"
+    wrongAnswer: "Victor Hugo"
+  - id: literature-082
+    question: "Ai là tác giả của Hamlet?"
+    correctAnswer: "William Shakespeare"
+    wrongAnswer: "Charles Dickens"
+  - id: literature-083
+    question: "Ai là tác giả của Những người khốn khổ?"
+    correctAnswer: "Victor Hugo"
+    wrongAnswer: "Lev Tolstoy"
+  - id: literature-084
+    question: "Ai là tác giả của Nhà thờ Đức Bà Paris?"
+    correctAnswer: "Victor Hugo"
+    wrongAnswer: "Mark Twain"
+  - id: literature-085
+    question: "Ai là tác giả của Chiến tranh và hòa bình?"
+    correctAnswer: "Lev Tolstoy"
+    wrongAnswer: "Fyodor Dostoevsky"
+  - id: literature-086
+    question: "Ai là tác giả của Anna Karenina?"
+    correctAnswer: "Lev Tolstoy"
+    wrongAnswer: "Victor Hugo"
+  - id: literature-087
+    question: "Ai là tác giả của Tội ác và hình phạt?"
+    correctAnswer: "Fyodor Dostoevsky"
+    wrongAnswer: "Lev Tolstoy"
+  - id: literature-088
+    question: "Ai là tác giả của Ông già và biển cả?"
+    correctAnswer: "Ernest Hemingway"
+    wrongAnswer: "Jack London"
+  - id: literature-089
+    question: "Ai là tác giả của Tiếng gọi nơi hoang dã?"
+    correctAnswer: "Jack London"
+    wrongAnswer: "Ernest Hemingway"
+  - id: literature-090
+    question: "Ai là tác giả của Hoàng tử bé?"
+    correctAnswer: "Antoine de Saint-Exupéry"
+    wrongAnswer: "Jules Verne"
+  - id: literature-091
+    question: "Ai là tác giả của Hai vạn dặm dưới biển?"
+    correctAnswer: "Jules Verne"
+    wrongAnswer: "Daniel Defoe"
+  - id: literature-092
+    question: "Ai là tác giả của Robinson Crusoe?"
+    correctAnswer: "Daniel Defoe"
+    wrongAnswer: "Jules Verne"
+  - id: literature-093
+    question: "Ai là tác giả của Những cuộc phiêu lưu của Tom Sawyer?"
+    correctAnswer: "Mark Twain"
+    wrongAnswer: "Charles Dickens"
+  - id: literature-094
+    question: "Ai là tác giả của Oliver Twist?"
+    correctAnswer: "Charles Dickens"
+    wrongAnswer: "Mark Twain"
+  - id: literature-095
+    question: "Ai là tác giả của Kiêu hãnh và định kiến?"
+    correctAnswer: "Jane Austen"
+    wrongAnswer: "Charlotte Brontë"
+  - id: literature-096
+    question: "Ai là tác giả của Jane Eyre?"
+    correctAnswer: "Charlotte Brontë"
+    wrongAnswer: "Jane Austen"
+  - id: literature-097
+    question: "Ai là tác giả của Don Quixote?"
+    correctAnswer: "Miguel de Cervantes"
+    wrongAnswer: "William Shakespeare"
+  - id: literature-098
+    question: "Ai là tác giả của Túp lều bác Tom?"
+    correctAnswer: "Harriet Beecher Stowe"
+    wrongAnswer: "Louisa May Alcott"
+  - id: literature-099
+    question: "Ai là tác giả của Những tấm lòng cao cả?"
+    correctAnswer: "Edmondo De Amicis"
+    wrongAnswer: "Carlo Collodi"
+  - id: literature-100
+    question: "Ai là tác giả của Pinocchio?"
+    correctAnswer: "Carlo Collodi"
+    wrongAnswer: "Hans Christian Andersen"
+  - id: literature-101
+    question: "Chị Dậu là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Tắt đèn"
+    wrongAnswer: "Số đỏ"
+  - id: literature-102
+    question: "Xuân Tóc Đỏ là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Số đỏ"
+    wrongAnswer: "Lão Hạc"
+  - id: literature-103
+    question: "Thị Nở xuất hiện trong truyện nào?"
+    correctAnswer: "Chí Phèo"
+    wrongAnswer: "Vợ nhặt"
+  - id: literature-104
+    question: "Lão Hạc bán con vật nào mình nuôi?"
+    correctAnswer: "Con chó"
+    wrongAnswer: "Con ngựa"
+  - id: literature-105
+    question: "Huấn Cao là nhân vật trong truyện nào?"
+    correctAnswer: "Chữ người tử tù"
+    wrongAnswer: "Hai đứa trẻ"
+  - id: literature-106
+    question: "Liên và An là hai chị em trong truyện nào?"
+    correctAnswer: "Hai đứa trẻ"
+    wrongAnswer: "Làng"
+  - id: literature-107
+    question: "Ông Hai là nhân vật trong truyện nào của Kim Lân?"
+    correctAnswer: "Làng"
+    wrongAnswer: "Vợ nhặt"
+  - id: literature-108
+    question: "Anh Tràng là nhân vật trong truyện nào?"
+    correctAnswer: "Vợ nhặt"
+    wrongAnswer: "Chiếc lược ngà"
+  - id: literature-109
+    question: "Mị là nhân vật trong truyện nào?"
+    correctAnswer: "Vợ chồng A Phủ"
+    wrongAnswer: "Lặng lẽ Sa Pa"
+  - id: literature-110
+    question: "A Phủ bị trói trong tác phẩm nào?"
+    correctAnswer: "Vợ chồng A Phủ"
+    wrongAnswer: "Bến quê"
+  - id: literature-111
+    question: "Tnú là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Rừng xà nu"
+    wrongAnswer: "Chiếc thuyền ngoài xa"
+  - id: literature-112
+    question: "Bé Thu là nhân vật trong truyện nào?"
+    correctAnswer: "Chiếc lược ngà"
+    wrongAnswer: "Lão Hạc"
+  - id: literature-113
+    question: "Ông Sáu làm món quà gì cho con trong Chiếc lược ngà?"
+    correctAnswer: "Chiếc lược"
+    wrongAnswer: "Con diều"
+  - id: literature-114
+    question: "Nhân vật anh thanh niên làm việc ở Sa Pa trong truyện nào?"
+    correctAnswer: "Lặng lẽ Sa Pa"
+    wrongAnswer: "Làng"
+  - id: literature-115
+    question: "Nhân vật Nhĩ xuất hiện trong truyện nào?"
+    correctAnswer: "Bến quê"
+    wrongAnswer: "Số đỏ"
+  - id: literature-116
+    question: "Phùng là người nghệ sĩ trong truyện nào?"
+    correctAnswer: "Chiếc thuyền ngoài xa"
+    wrongAnswer: "Vợ nhặt"
+  - id: literature-117
+    question: "Chiến và Việt là hai chị em trong tác phẩm nào?"
+    correctAnswer: "Những đứa con trong gia đình"
+    wrongAnswer: "Hai đứa trẻ"
+  - id: literature-118
+    question: "Dế Choắt xuất hiện trong tác phẩm nào?"
+    correctAnswer: "Dế Mèn phiêu lưu ký"
+    wrongAnswer: "Đất rừng phương Nam"
+  - id: literature-119
+    question: "Thúy Kiều là chị hay em của Thúy Vân?"
+    correctAnswer: "Chị"
+    wrongAnswer: "Em"
+  - id: literature-120
+    question: "Kim Trọng là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Truyện Kiều"
+    wrongAnswer: "Lục Vân Tiên"
+  - id: literature-121
+    question: "Kiều Nguyệt Nga là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Lục Vân Tiên"
+    wrongAnswer: "Truyện Kiều"
+  - id: literature-122
+    question: "Sơn Tinh trong truyền thuyết gắn với núi hay nước?"
+    correctAnswer: "Núi"
+    wrongAnswer: "Nước"
+  - id: literature-123
+    question: "Thủy Tinh trong truyền thuyết gắn với sức mạnh nào?"
+    correctAnswer: "Nước"
+    wrongAnswer: "Lửa"
+  - id: literature-124
+    question: "Thánh Gióng cưỡi con vật bằng gì ra trận?"
+    correctAnswer: "Sắt"
+    wrongAnswer: "Gỗ"
+  - id: literature-125
+    question: "Sọ Dừa thuộc loại truyện dân gian nào?"
+    correctAnswer: "Cổ tích"
+    wrongAnswer: "Truyện cười"
+  - id: literature-126
+    question: "Tấm và Cám là nhân vật thuộc thể loại nào?"
+    correctAnswer: "Truyện cổ tích"
+    wrongAnswer: "Hồi ký"
+  - id: literature-127
+    question: "Thạch Sanh dùng nhạc cụ nào để thể hiện tài năng?"
+    correctAnswer: "Đàn"
+    wrongAnswer: "Kèn saxophone"
+  - id: literature-128
+    question: "Truyện Cây khế gắn với con vật nào đến ăn quả?"
+    correctAnswer: "Chim"
+    wrongAnswer: "Cá"
+  - id: literature-129
+    question: "Truyện Ếch ngồi đáy giếng phê phán điều gì?"
+    correctAnswer: "Hiểu biết hạn hẹp, chủ quan"
+    wrongAnswer: "Tinh thần ham học"
+  - id: literature-130
+    question: "Truyện Thầy bói xem voi nhắc tránh cách nhìn nào?"
+    correctAnswer: "Phiến diện"
+    wrongAnswer: "Toàn diện"
+  - id: literature-131
+    question: "Truyện Đẽo cày giữa đường phê phán điều gì?"
+    correctAnswer: "Thiếu chủ kiến"
+    wrongAnswer: "Kiên trì với lý lẽ đúng"
+  - id: literature-132
+    question: "Nhân vật ông lão Santiago thuộc tác phẩm nào?"
+    correctAnswer: "Ông già và biển cả"
+    wrongAnswer: "Don Quixote"
+  - id: literature-133
+    question: "Thuyền trưởng Nemo xuất hiện trong tác phẩm nào?"
+    correctAnswer: "Hai vạn dặm dưới biển"
+    wrongAnswer: "Robinson Crusoe"
+  - id: literature-134
+    question: "Jean Valjean là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Những người khốn khổ"
+    wrongAnswer: "Hamlet"
+  - id: literature-135
+    question: "Quasimodo là nhân vật trong tác phẩm nào?"
+    correctAnswer: "Nhà thờ Đức Bà Paris"
+    wrongAnswer: "Oliver Twist"
+  - id: literature-136
+    question: "Don Quixote thường được mô tả cùng người đồng hành nào?"
+    correctAnswer: "Sancho Panza"
+    wrongAnswer: "Robinson Crusoe"
+  - id: literature-137
+    question: "Romeo và Juliet là tác phẩm thuộc loại hình nào?"
+    correctAnswer: "Kịch"
+    wrongAnswer: "Hồi ký"
+  - id: literature-138
+    question: "Hamlet là một tác phẩm thuộc thể loại kịch nào?"
+    correctAnswer: "Bi kịch"
+    wrongAnswer: "Hài kịch thuần túy"
+  - id: literature-139
+    question: "Hoàng tử bé gặp con vật nào dạy về sự gắn bó?"
+    correctAnswer: "Cáo"
+    wrongAnswer: "Cá voi"
+  - id: literature-140
+    question: "Pinocchio là cậu bé có xuất thân từ chất liệu nào?"
+    correctAnswer: "Gỗ"
+    wrongAnswer: "Đá"
+  - id: literature-141
+    question: "Nàng tiên cá gắn với tên tuổi tác giả nào?"
+    correctAnswer: "Hans Christian Andersen"
+    wrongAnswer: "Jules Verne"
+  - id: literature-142
+    question: "Cô bé bán diêm gắn với tên tuổi tác giả nào?"
+    correctAnswer: "Hans Christian Andersen"
+    wrongAnswer: "Victor Hugo"
+  - id: literature-143
+    question: "Alice ở xứ sở thần tiên do ai sáng tác?"
+    correctAnswer: "Lewis Carroll"
+    wrongAnswer: "Jane Austen"
+  - id: literature-144
+    question: "Những người phụ nữ nhỏ bé do ai sáng tác?"
+    correctAnswer: "Louisa May Alcott"
+    wrongAnswer: "Harriet Beecher Stowe"
+  - id: literature-145
+    question: "Gulliver du ký do ai sáng tác?"
+    correctAnswer: "Jonathan Swift"
+    wrongAnswer: "Daniel Defoe"
+  - id: literature-146
+    question: "Truyện Kiều chủ yếu viết bằng thể thơ nào?"
+    correctAnswer: "Lục bát"
+    wrongAnswer: "Thất ngôn bát cú"
+  - id: literature-147
+    question: "Truyện Kiều được sáng tác bằng loại chữ nào?"
+    correctAnswer: "Chữ Nôm"
+    wrongAnswer: "Chữ Latin nguyên bản"
+  - id: literature-148
+    question: "Bình Ngô đại cáo được viết bằng loại chữ nào?"
+    correctAnswer: "Chữ Hán"
+    wrongAnswer: "Chữ Nôm"
+  - id: literature-149
+    question: "Nhật ký trong tù nguyên tác chủ yếu viết bằng chữ nào?"
+    correctAnswer: "Chữ Hán"
+    wrongAnswer: "Chữ Quốc ngữ"
+  - id: literature-150
+    question: "Qua Đèo Ngang được viết theo thể thơ nào?"
+    correctAnswer: "Thất ngôn bát cú"
+    wrongAnswer: "Lục bát"
+  - id: literature-151
+    question: "Một cặp câu lục bát gồm câu sáu tiếng và câu mấy tiếng?"
+    correctAnswer: "Tám tiếng"
+    wrongAnswer: "Bảy tiếng"
+  - id: literature-152
+    question: "Thất ngôn là câu thơ thường có mấy tiếng?"
+    correctAnswer: "Bảy tiếng"
+    wrongAnswer: "Năm tiếng"
+  - id: literature-153
+    question: "Ngũ ngôn là câu thơ thường có mấy tiếng?"
+    correctAnswer: "Năm tiếng"
+    wrongAnswer: "Tám tiếng"
+  - id: literature-154
+    question: "Một bài thất ngôn bát cú có mấy câu?"
+    correctAnswer: "Tám câu"
+    wrongAnswer: "Bốn câu"
+  - id: literature-155
+    question: "Thất ngôn tứ tuyệt thường có mấy câu?"
+    correctAnswer: "Bốn câu"
+    wrongAnswer: "Tám câu"
+  - id: literature-156
+    question: "Thể thơ không buộc số tiếng cố định thường gọi là gì?"
+    correctAnswer: "Thơ tự do"
+    wrongAnswer: "Lục bát chuẩn"
+  - id: literature-157
+    question: "Nhân hóa là cách làm gì?"
+    correctAnswer: "Gán đặc điểm con người cho vật"
+    wrongAnswer: "Chỉ liệt kê số lượng vật"
+  - id: literature-158
+    question: "So sánh tu từ thường đặt các sự vật trong quan hệ nào?"
+    correctAnswer: "Có nét tương đồng"
+    wrongAnswer: "Hoàn toàn không liên quan"
+  - id: literature-159
+    question: "Ẩn dụ thường gọi sự vật bằng tên sự vật khác dựa trên gì?"
+    correctAnswer: "Sự tương đồng"
+    wrongAnswer: "Sự ngẫu nhiên tuyệt đối"
+  - id: literature-160
+    question: "Hoán dụ thường dựa trên quan hệ nào?"
+    correctAnswer: "Gần gũi, liên hệ thực tế"
+    wrongAnswer: "Chỉ giống âm đầu"
+  - id: literature-161
+    question: "Điệp ngữ là biện pháp làm gì?"
+    correctAnswer: "Lặp lại từ ngữ có dụng ý"
+    wrongAnswer: "Xóa hết từ ngữ"
+  - id: literature-162
+    question: "Nói quá là cách diễn đạt như thế nào?"
+    correctAnswer: "Phóng đại mức độ để nhấn mạnh"
+    wrongAnswer: "Luôn giảm nhẹ mọi mức độ"
+  - id: literature-163
+    question: "Nói giảm nói tránh thường nhằm điều gì?"
+    correctAnswer: "Diễn đạt tế nhị, giảm cảm giác nặng nề"
+    wrongAnswer: "Làm lời nói thô hơn"
+  - id: literature-164
+    question: "Liệt kê là cách sắp xếp điều gì?"
+    correctAnswer: "Các từ, cụm từ cùng loại"
+    wrongAnswer: "Chỉ một từ duy nhất"
+  - id: literature-165
+    question: "Câu hỏi tu từ thường nhằm mục đích nào?"
+    correctAnswer: "Bộc lộ, nhấn mạnh ý"
+    wrongAnswer: "Luôn cần người nghe trả lời ngay"
+  - id: literature-166
+    question: "Từ láy được tạo bởi sự lặp lại về yếu tố nào?"
+    correctAnswer: "Âm thanh"
+    wrongAnswer: "Chỉ nghĩa đồng nhất"
+  - id: literature-167
+    question: "Từ đồng nghĩa có quan hệ thế nào về nghĩa?"
+    correctAnswer: "Gần hoặc giống nhau"
+    wrongAnswer: "Luôn đối lập nhau"
+  - id: literature-168
+    question: "Từ trái nghĩa có quan hệ thế nào?"
+    correctAnswer: "Nghĩa đối lập"
+    wrongAnswer: "Nghĩa hoàn toàn giống"
+  - id: literature-169
+    question: "Từ đồng âm có đặc điểm nào?"
+    correctAnswer: "Giống âm, khác nghĩa"
+    wrongAnswer: "Khác âm, cùng nghĩa"
+  - id: literature-170
+    question: "Thành ngữ thường có cấu trúc như thế nào?"
+    correctAnswer: "Tương đối cố định"
+    wrongAnswer: "Luôn thay tùy ý mọi từ"
+  - id: literature-171
+    question: "Tục ngữ thường đúc kết điều gì?"
+    correctAnswer: "Kinh nghiệm và nhận xét dân gian"
+    wrongAnswer: "Chỉ tên nhân vật hư cấu"
+  - id: literature-172
+    question: "Ca dao thường thể hiện nổi bật điều gì?"
+    correctAnswer: "Tình cảm, đời sống tâm hồn dân gian"
+    wrongAnswer: "Chỉ bảng số liệu"
+  - id: literature-173
+    question: "Truyền thuyết thường gắn với yếu tố nào?"
+    correctAnswer: "Nhân vật, sự kiện được dân gian ghi nhớ"
+    wrongAnswer: "Chỉ tin thời tiết"
+  - id: literature-174
+    question: "Truyện cổ tích thường có yếu tố nào?"
+    correctAnswer: "Kỳ ảo và ước mơ về công bằng"
+    wrongAnswer: "Chỉ công thức toán học"
+  - id: literature-175
+    question: "Truyện ngụ ngôn thường hướng tới điều gì?"
+    correctAnswer: "Bài học ứng xử"
+    wrongAnswer: "Chỉ mô tả một thực nghiệm"
+  - id: literature-176
+    question: "Truyện cười thường tạo hiệu quả gì?"
+    correctAnswer: "Gây cười và có thể phê phán"
+    wrongAnswer: "Chỉ ghi chép niên đại"
+  - id: literature-177
+    question: "Tự sự là phương thức chủ yếu làm gì?"
+    correctAnswer: "Kể lại sự việc"
+    wrongAnswer: "Chỉ bộc lộ cảm xúc không sự việc"
+  - id: literature-178
+    question: "Miêu tả giúp người đọc hình dung điều gì?"
+    correctAnswer: "Đặc điểm, hình dáng và trạng thái"
+    wrongAnswer: "Chỉ kết quả phép tính"
+  - id: literature-179
+    question: "Biểu cảm hướng chủ yếu tới điều gì?"
+    correctAnswer: "Bộc lộ tình cảm"
+    wrongAnswer: "Chỉ nêu số liệu"
+  - id: literature-180
+    question: "Nghị luận chủ yếu sử dụng điều gì để thuyết phục?"
+    correctAnswer: "Lý lẽ và bằng chứng"
+    wrongAnswer: "Chỉ liệt kê màu sắc"
+  - id: literature-181
+    question: "Thuyết minh chủ yếu cung cấp điều gì?"
+    correctAnswer: "Tri thức về đối tượng"
+    wrongAnswer: "Chỉ lời thoại hư cấu"
+  - id: literature-182
+    question: "Luận điểm là gì trong bài nghị luận?"
+    correctAnswer: "Ý kiến chính được bảo vệ"
+    wrongAnswer: "Một lỗi chính tả"
+  - id: literature-183
+    question: "Luận cứ thường gồm những gì?"
+    correctAnswer: "Lý lẽ và bằng chứng"
+    wrongAnswer: "Chỉ tên tác giả"
+  - id: literature-184
+    question: "Cốt truyện là gì?"
+    correctAnswer: "Hệ thống sự kiện của tác phẩm tự sự"
+    wrongAnswer: "Chỉ màu bìa sách"
+  - id: literature-185
+    question: "Nhân vật trữ tình gắn chủ yếu với điều gì?"
+    correctAnswer: "Chủ thể bộc lộ cảm xúc trong thơ"
+    wrongAnswer: "Chỉ người in sách"
+  - id: literature-186
+    question: "Ngôi kể thứ nhất thường dùng đại từ nào?"
+    correctAnswer: "Tôi"
+    wrongAnswer: "Hắn trong mọi câu"
+  - id: literature-187
+    question: "Người kể chuyện có luôn đồng nhất với tác giả không?"
+    correctAnswer: "Không"
+    wrongAnswer: "Có"
+  - id: literature-188
+    question: "Lời thoại là lời của ai trong tác phẩm?"
+    correctAnswer: "Nhân vật"
+    wrongAnswer: "Chỉ nhà xuất bản"
+  - id: literature-189
+    question: "Độc thoại nội tâm diễn ra chủ yếu ở đâu?"
+    correctAnswer: "Trong suy nghĩ của nhân vật"
+    wrongAnswer: "Trong danh mục sách"
+  - id: literature-190
+    question: "Chủ đề là gì?"
+    correctAnswer: "Vấn đề trung tâm tác phẩm đề cập"
+    wrongAnswer: "Chỉ tên nhà in"
+  - id: literature-191
+    question: "Đề tài là phạm vi nào của tác phẩm?"
+    correctAnswer: "Đời sống được tác phẩm phản ánh"
+    wrongAnswer: "Chỉ kích thước trang giấy"
+  - id: literature-192
+    question: "Hình ảnh nghệ thuật có thể gợi điều gì?"
+    correctAnswer: "Ý nghĩa và cảm xúc"
+    wrongAnswer: "Chỉ số trang"
+  - id: literature-193
+    question: "Chi tiết nghệ thuật có vai trò nào?"
+    correctAnswer: "Góp phần thể hiện nhân vật, chủ đề"
+    wrongAnswer: "Luôn không có ý nghĩa"
+  - id: literature-194
+    question: "Xung đột là yếu tố quan trọng của loại hình nào?"
+    correctAnswer: "Kịch"
+    wrongAnswer: "Từ điển chính tả"
+  - id: literature-195
+    question: "Hồi ký thường gắn với nội dung nào?"
+    correctAnswer: "Những trải nghiệm được người viết nhớ lại"
+    wrongAnswer: "Chỉ lời tiên đoán tương lai"
+  - id: literature-196
+    question: "Tùy bút thường có nét nào?"
+    correctAnswer: "Linh hoạt, giàu cảm xúc và cái tôi"
+    wrongAnswer: "Bắt buộc chỉ có bảng số liệu"
+  - id: literature-197
+    question: "Bút ký thường kết hợp ghi chép sự thật với gì?"
+    correctAnswer: "Cảm nhận của người viết"
+    wrongAnswer: "Chỉ công thức đại số"
+  - id: literature-198
+    question: "Truyện ngắn thường có dung lượng so với tiểu thuyết thế nào?"
+    correctAnswer: "Ngắn hơn"
+    wrongAnswer: "Luôn dài hơn"
+  - id: literature-199
+    question: "Văn học dân gian được lưu truyền chủ yếu theo cách nào trước khi ghi chép?"
+    correctAnswer: "Truyền miệng"
+    wrongAnswer: "Chỉ qua mạng Internet"
+  - id: literature-200
+    question: "Tác phẩm khuyết danh có nghĩa là gì?"
+    correctAnswer: "Chưa rõ tên tác giả"
+    wrongAnswer: "Không có nội dung"

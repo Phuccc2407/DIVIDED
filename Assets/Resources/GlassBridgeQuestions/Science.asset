@@ -1,0 +1,821 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fdd866ef8d0558aa259678970231f86, type: 3}
+  m_Name: Science
+  m_EditorClassIdentifier: Assembly-CSharp::GlassBridgeQuestionSet
+  subjectId: science
+  title: "Khoa học"
+  description: "Sinh học, vật lý, hóa học và thiên văn"
+  referenceUrls:
+  - "https://science.nasa.gov/solar-system/solar-system-facts/"
+  - "https://science.nasa.gov/solar-system/planets/"
+  questions:
+  - id: science-001
+    question: "Hành tinh nào gần Mặt Trời nhất?"
+    correctAnswer: "Sao Thủy"
+    wrongAnswer: "Sao Kim"
+  - id: science-002
+    question: "Hành tinh nào được gọi là hành tinh đỏ?"
+    correctAnswer: "Sao Hỏa"
+    wrongAnswer: "Sao Mộc"
+  - id: science-003
+    question: "Trái Đất là hành tinh thứ mấy tính từ Mặt Trời?"
+    correctAnswer: "Thứ ba"
+    wrongAnswer: "Thứ tư"
+  - id: science-004
+    question: "Hành tinh lớn nhất Hệ Mặt Trời là gì?"
+    correctAnswer: "Sao Mộc"
+    wrongAnswer: "Sao Thủy"
+  - id: science-005
+    question: "Hành tinh nổi tiếng với hệ vành đai rõ là gì?"
+    correctAnswer: "Sao Thổ"
+    wrongAnswer: "Sao Hỏa"
+  - id: science-006
+    question: "Mặt Trời thuộc loại thiên thể nào?"
+    correctAnswer: "Ngôi sao"
+    wrongAnswer: "Hành tinh"
+  - id: science-007
+    question: "Mặt Trăng là vệ tinh tự nhiên của thiên thể nào?"
+    correctAnswer: "Trái Đất"
+    wrongAnswer: "Sao Kim"
+  - id: science-008
+    question: "Hệ Mặt Trời có bao nhiêu hành tinh theo phân loại hiện hành?"
+    correctAnswer: "8"
+    wrongAnswer: "9"
+  - id: science-009
+    question: "Sao Diêm Vương được xếp vào loại nào?"
+    correctAnswer: "Hành tinh lùn"
+    wrongAnswer: "Ngôi sao"
+  - id: science-010
+    question: "Hành tinh nào nằm xa Mặt Trời nhất trong tám hành tinh?"
+    correctAnswer: "Sao Hải Vương"
+    wrongAnswer: "Sao Thiên Vương"
+  - id: science-011
+    question: "Trái Đất quay quanh thiên thể nào?"
+    correctAnswer: "Mặt Trời"
+    wrongAnswer: "Sao Mộc"
+  - id: science-012
+    question: "Ngày và đêm chủ yếu do chuyển động nào?"
+    correctAnswer: "Trái Đất tự quay"
+    wrongAnswer: "Mặt Trăng phát sáng"
+  - id: science-013
+    question: "Một vòng Trái Đất quanh Mặt Trời kéo dài xấp xỉ bao lâu?"
+    correctAnswer: "Một năm"
+    wrongAnswer: "Một tháng"
+  - id: science-014
+    question: "Các mùa trên Trái Đất chủ yếu liên quan đến yếu tố nào?"
+    correctAnswer: "Độ nghiêng trục và chuyển động quanh Mặt Trời"
+    wrongAnswer: "Mặt Trăng đổi màu"
+  - id: science-015
+    question: "Mặt Trăng có tự phát ánh sáng nhìn thấy như Mặt Trời không?"
+    correctAnswer: "Không"
+    wrongAnswer: "Có"
+  - id: science-016
+    question: "Ánh sáng Mặt Trăng ta nhìn thấy chủ yếu là gì?"
+    correctAnswer: "Ánh sáng Mặt Trời phản xạ"
+    wrongAnswer: "Ánh sáng do nước biển tạo ra"
+  - id: science-017
+    question: "Nhật thực xảy ra khi thiên thể nào che Mặt Trời đối với người quan sát?"
+    correctAnswer: "Mặt Trăng"
+    wrongAnswer: "Sao Hỏa"
+  - id: science-018
+    question: "Nguyệt thực xảy ra khi Mặt Trăng đi vào vùng bóng của thiên thể nào?"
+    correctAnswer: "Trái Đất"
+    wrongAnswer: "Sao Kim"
+  - id: science-019
+    question: "Kính thiên văn chủ yếu dùng để quan sát gì?"
+    correctAnswer: "Thiên thể ở xa"
+    wrongAnswer: "Vi khuẩn trong nước"
+  - id: science-020
+    question: "Đơn vị năm ánh sáng đo đại lượng nào?"
+    correctAnswer: "Khoảng cách"
+    wrongAnswer: "Thời gian của một ngày"
+  - id: science-021
+    question: "Ngân Hà thuộc loại đối tượng nào?"
+    correctAnswer: "Thiên hà"
+    wrongAnswer: "Một hành tinh"
+  - id: science-022
+    question: "Mặt Trời nằm trong thiên hà nào?"
+    correctAnswer: "Ngân Hà"
+    wrongAnswer: "Andromeda"
+  - id: science-023
+    question: "Sao chổi thường nổi bật với đặc điểm nào khi gần Mặt Trời?"
+    correctAnswer: "Đuôi khí và bụi"
+    wrongAnswer: "Vành đai bằng thép"
+  - id: science-024
+    question: "Vành đai tiểu hành tinh chính nằm giữa hai hành tinh nào?"
+    correctAnswer: "Sao Hỏa và Sao Mộc"
+    wrongAnswer: "Sao Thủy và Sao Kim"
+  - id: science-025
+    question: "Khí quyển Trái Đất chứa nhiều nhất khí nào?"
+    correctAnswer: "Nitơ"
+    wrongAnswer: "Oxy"
+  - id: science-026
+    question: "Tầng ozone giúp hấp thụ phần lớn loại bức xạ có hại nào?"
+    correctAnswer: "Tia tử ngoại"
+    wrongAnswer: "Sóng âm"
+  - id: science-027
+    question: "Lực giữ các hành tinh trên quỹ đạo quanh Mặt Trời là gì?"
+    correctAnswer: "Lực hấp dẫn"
+    wrongAnswer: "Lực ma sát lăn"
+  - id: science-028
+    question: "Sao Kim có nhiệt độ bề mặt trung bình cao hơn hay thấp hơn Sao Hỏa?"
+    correctAnswer: "Cao hơn"
+    wrongAnswer: "Thấp hơn"
+  - id: science-029
+    question: "Sao Thủy có gần Mặt Trời hơn Trái Đất không?"
+    correctAnswer: "Có"
+    wrongAnswer: "Không"
+  - id: science-030
+    question: "Mặt Trời tạo năng lượng chủ yếu bằng quá trình nào?"
+    correctAnswer: "Nhiệt hạch"
+    wrongAnswer: "Đốt than"
+  - id: science-031
+    question: "Ngôi sao gần Trái Đất nhất là gì?"
+    correctAnswer: "Mặt Trời"
+    wrongAnswer: "Sao Bắc Cực"
+  - id: science-032
+    question: "Sao Bắc Cực thường hỗ trợ xác định hướng nào ở Bắc bán cầu?"
+    correctAnswer: "Bắc"
+    wrongAnswer: "Nam"
+  - id: science-033
+    question: "Vũ trụ có chứa các thiên hà không?"
+    correctAnswer: "Có"
+    wrongAnswer: "Không"
+  - id: science-034
+    question: "Một vệ tinh nhân tạo do ai tạo ra?"
+    correctAnswer: "Con người"
+    wrongAnswer: "Luôn tự hình thành như Mặt Trăng"
+  - id: science-035
+    question: "Trạm vũ trụ hoạt động chủ yếu ở đâu?"
+    correctAnswer: "Trong không gian"
+    wrongAnswer: "Dưới đáy đại dương"
+  - id: science-036
+    question: "Phi hành gia dùng bộ đồ vũ trụ để làm gì?"
+    correctAnswer: "Bảo vệ cơ thể trong môi trường khắc nghiệt"
+    wrongAnswer: "Tăng trọng lượng cơ thể vô hạn"
+  - id: science-037
+    question: "Lỗ đen có lực hấp dẫn mạnh đến mức gì trong chân trời sự kiện?"
+    correctAnswer: "Ánh sáng không thoát ra được"
+    wrongAnswer: "Âm thanh truyền nhanh hơn ánh sáng"
+  - id: science-038
+    question: "Trăng tròn và trăng khuyết chủ yếu do điều gì?"
+    correctAnswer: "Góc nhìn phần Mặt Trăng được chiếu sáng"
+    wrongAnswer: "Mặt Trăng thay đổi hình dạng vật lý mỗi đêm"
+  - id: science-039
+    question: "Thủy triều chịu ảnh hưởng đáng kể của lực hấp dẫn từ đâu?"
+    correctAnswer: "Mặt Trăng và Mặt Trời"
+    wrongAnswer: "Chỉ mây trên trời"
+  - id: science-040
+    question: "Ban ngày ta khó thấy phần lớn các sao vì sao?"
+    correctAnswer: "Ánh sáng bầu trời làm chúng bị lấn át"
+    wrongAnswer: "Các sao đều tắt vào ban ngày"
+  - id: science-041
+    question: "Nước có công thức hóa học nào?"
+    correctAnswer: "H2O"
+    wrongAnswer: "CO2"
+  - id: science-042
+    question: "Khí carbon dioxide có công thức nào?"
+    correctAnswer: "CO2"
+    wrongAnswer: "O2"
+  - id: science-043
+    question: "Khí oxy có công thức phân tử phổ biến nào?"
+    correctAnswer: "O2"
+    wrongAnswer: "N2"
+  - id: science-044
+    question: "Muối ăn tinh khiết chủ yếu là chất nào?"
+    correctAnswer: "NaCl"
+    wrongAnswer: "CaCO3"
+  - id: science-045
+    question: "Ký hiệu hóa học của vàng là gì?"
+    correctAnswer: "Au"
+    wrongAnswer: "Ag"
+  - id: science-046
+    question: "Ký hiệu hóa học của bạc là gì?"
+    correctAnswer: "Ag"
+    wrongAnswer: "Au"
+  - id: science-047
+    question: "Ký hiệu hóa học của sắt là gì?"
+    correctAnswer: "Fe"
+    wrongAnswer: "Cu"
+  - id: science-048
+    question: "Ký hiệu hóa học của đồng là gì?"
+    correctAnswer: "Cu"
+    wrongAnswer: "Fe"
+  - id: science-049
+    question: "Ký hiệu hóa học của oxy là gì?"
+    correctAnswer: "O"
+    wrongAnswer: "C"
+  - id: science-050
+    question: "Ký hiệu hóa học của hydro là gì?"
+    correctAnswer: "H"
+    wrongAnswer: "He"
+  - id: science-051
+    question: "Ký hiệu hóa học của carbon là gì?"
+    correctAnswer: "C"
+    wrongAnswer: "Ca"
+  - id: science-052
+    question: "Ký hiệu hóa học của canxi là gì?"
+    correctAnswer: "Ca"
+    wrongAnswer: "C"
+  - id: science-053
+    question: "Hạt mang điện âm trong nguyên tử là gì?"
+    correctAnswer: "Electron"
+    wrongAnswer: "Proton"
+  - id: science-054
+    question: "Hạt mang điện dương trong hạt nhân là gì?"
+    correctAnswer: "Proton"
+    wrongAnswer: "Electron"
+  - id: science-055
+    question: "Neutron có điện tích như thế nào?"
+    correctAnswer: "Không mang điện"
+    wrongAnswer: "Mang điện âm"
+  - id: science-056
+    question: "Số proton quyết định điều gì của nguyên tử?"
+    correctAnswer: "Nguyên tố hóa học"
+    wrongAnswer: "Màu của mọi vật chứa nguyên tử đó"
+  - id: science-057
+    question: "Bảng tuần hoàn sắp xếp nguyên tố theo chiều tăng của đại lượng nào?"
+    correctAnswer: "Số hiệu nguyên tử"
+    wrongAnswer: "Kích thước tên gọi"
+  - id: science-058
+    question: "Dung dịch có pH nhỏ hơn 7 ở điều kiện thông thường thường là gì?"
+    correctAnswer: "Có tính axit"
+    wrongAnswer: "Có tính bazơ"
+  - id: science-059
+    question: "Dung dịch có pH lớn hơn 7 ở điều kiện thông thường thường là gì?"
+    correctAnswer: "Có tính bazơ"
+    wrongAnswer: "Có tính axit"
+  - id: science-060
+    question: "Nước tinh khiết ở 25 độ C có pH xấp xỉ bao nhiêu?"
+    correctAnswer: "7"
+    wrongAnswer: "1"
+  - id: science-061
+    question: "Quỳ tím gặp dung dịch axit thường chuyển màu gì?"
+    correctAnswer: "Đỏ"
+    wrongAnswer: "Xanh"
+  - id: science-062
+    question: "Quỳ tím gặp dung dịch bazơ thường chuyển màu gì?"
+    correctAnswer: "Xanh"
+    wrongAnswer: "Đỏ"
+  - id: science-063
+    question: "Sự gỉ sắt có liên quan đến quá trình nào?"
+    correctAnswer: "Oxy hóa"
+    wrongAnswer: "Đóng băng nước"
+  - id: science-064
+    question: "Khi đốt nhiên liệu, năng lượng hóa học thường chuyển thành gì?"
+    correctAnswer: "Nhiệt và ánh sáng"
+    wrongAnswer: "Chỉ năng lượng âm vô hạn"
+  - id: science-065
+    question: "Chất xúc tác có vai trò chính nào?"
+    correctAnswer: "Làm thay đổi tốc độ phản ứng"
+    wrongAnswer: "Luôn biến thành sản phẩm chính"
+  - id: science-066
+    question: "Không khí là hỗn hợp hay nguyên tố tinh khiết?"
+    correctAnswer: "Hỗn hợp"
+    wrongAnswer: "Nguyên tố tinh khiết"
+  - id: science-067
+    question: "Nước muối là dung dịch hay nguyên tố?"
+    correctAnswer: "Dung dịch"
+    wrongAnswer: "Nguyên tố"
+  - id: science-068
+    question: "Đường tan trong nước tạo thành loại hỗn hợp nào khi tan hoàn toàn?"
+    correctAnswer: "Dung dịch"
+    wrongAnswer: "Hỗn hợp có thể tách đường bằng rây thô"
+  - id: science-069
+    question: "Lọc thường dùng tách loại chất nào khỏi chất lỏng?"
+    correctAnswer: "Chất rắn không tan"
+    wrongAnswer: "Muối đã tan hoàn toàn"
+  - id: science-070
+    question: "Cô cạn nước muối có thể thu được gì?"
+    correctAnswer: "Muối"
+    wrongAnswer: "Khí oxy tinh khiết"
+  - id: science-071
+    question: "Chưng cất dựa nhiều vào sự khác nhau về gì?"
+    correctAnswer: "Nhiệt độ sôi"
+    wrongAnswer: "Độ dài tên chất"
+  - id: science-072
+    question: "Kim cương và than chì đều cấu tạo chủ yếu từ nguyên tố nào?"
+    correctAnswer: "Carbon"
+    wrongAnswer: "Sắt"
+  - id: science-073
+    question: "Khí heli có ký hiệu nguyên tố nào?"
+    correctAnswer: "He"
+    wrongAnswer: "H"
+  - id: science-074
+    question: "Khí dùng phổ biến để bơm bóng bay an toàn hơn hydro là gì?"
+    correctAnswer: "Heli"
+    wrongAnswer: "Clo"
+  - id: science-075
+    question: "Clo có ký hiệu nguyên tố nào?"
+    correctAnswer: "Cl"
+    wrongAnswer: "Co"
+  - id: science-076
+    question: "Canxi carbonate là thành phần chính của loại đá nào?"
+    correctAnswer: "Đá vôi"
+    wrongAnswer: "Đá muối tinh khiết"
+  - id: science-077
+    question: "Sắt bị nam châm hút mạnh hơn vật liệu nào?"
+    correctAnswer: "Gỗ"
+    wrongAnswer: "Thép chứa sắt thông thường"
+  - id: science-078
+    question: "Đồng là kim loại hay phi kim?"
+    correctAnswer: "Kim loại"
+    wrongAnswer: "Phi kim"
+  - id: science-079
+    question: "Oxy là kim loại hay phi kim?"
+    correctAnswer: "Phi kim"
+    wrongAnswer: "Kim loại"
+  - id: science-080
+    question: "Hợp chất được tạo thành từ nguyên tố như thế nào?"
+    correctAnswer: "Từ hai nguyên tố hóa học trở lên"
+    wrongAnswer: "Bắt buộc chỉ một nguyên tố"
+  - id: science-081
+    question: "Đơn vị SI của lực là gì?"
+    correctAnswer: "Newton"
+    wrongAnswer: "Watt"
+  - id: science-082
+    question: "Đơn vị SI của công suất là gì?"
+    correctAnswer: "Watt"
+    wrongAnswer: "Joule"
+  - id: science-083
+    question: "Đơn vị SI của năng lượng là gì?"
+    correctAnswer: "Joule"
+    wrongAnswer: "Ampere"
+  - id: science-084
+    question: "Đơn vị SI của cường độ dòng điện là gì?"
+    correctAnswer: "Ampere"
+    wrongAnswer: "Volt"
+  - id: science-085
+    question: "Đơn vị của hiệu điện thế là gì?"
+    correctAnswer: "Volt"
+    wrongAnswer: "Ohm"
+  - id: science-086
+    question: "Đơn vị của điện trở là gì?"
+    correctAnswer: "Ohm"
+    wrongAnswer: "Watt"
+  - id: science-087
+    question: "Đơn vị SI của khối lượng là gì?"
+    correctAnswer: "Kilogram"
+    wrongAnswer: "Newton"
+  - id: science-088
+    question: "Đơn vị SI của chiều dài là gì?"
+    correctAnswer: "Mét"
+    wrongAnswer: "Lít"
+  - id: science-089
+    question: "Đơn vị SI của thời gian là gì?"
+    correctAnswer: "Giây"
+    wrongAnswer: "Mét"
+  - id: science-090
+    question: "Tốc độ được tính bằng quãng đường chia cho đại lượng nào?"
+    correctAnswer: "Thời gian"
+    wrongAnswer: "Khối lượng"
+  - id: science-091
+    question: "Lực hấp dẫn gần mặt đất làm vật có xu hướng chuyển động về đâu?"
+    correctAnswer: "Về phía Trái Đất"
+    wrongAnswer: "Luôn lên cao"
+  - id: science-092
+    question: "Ma sát thường có tác dụng nào với chuyển động trượt?"
+    correctAnswer: "Cản trở chuyển động tương đối"
+    wrongAnswer: "Luôn làm vật tăng tốc vô hạn"
+  - id: science-093
+    question: "Ánh sáng và âm thanh trong không khí, thứ nào nhanh hơn?"
+    correctAnswer: "Ánh sáng"
+    wrongAnswer: "Âm thanh"
+  - id: science-094
+    question: "Âm thanh có truyền được trong chân không không?"
+    correctAnswer: "Không"
+    wrongAnswer: "Có"
+  - id: science-095
+    question: "Ánh sáng có truyền được trong chân không không?"
+    correctAnswer: "Có"
+    wrongAnswer: "Không"
+  - id: science-096
+    question: "Âm thanh phát ra từ vật thường có đặc điểm gì?"
+    correctAnswer: "Dao động"
+    wrongAnswer: "Luôn đứng yên tuyệt đối"
+  - id: science-097
+    question: "Âm cao hay thấp phụ thuộc chủ yếu vào gì?"
+    correctAnswer: "Tần số"
+    wrongAnswer: "Màu sắc nguồn âm"
+  - id: science-098
+    question: "Âm to hay nhỏ liên quan nhiều đến gì?"
+    correctAnswer: "Biên độ dao động"
+    wrongAnswer: "Tên nhạc cụ dài hay ngắn"
+  - id: science-099
+    question: "Gương phẳng tạo ảnh thông thường có tính chất nào?"
+    correctAnswer: "Ảnh ảo"
+    wrongAnswer: "Ảnh hứng trực tiếp trên màn phía trước gương"
+  - id: science-100
+    question: "Sự đổi hướng ánh sáng khi qua hai môi trường gọi là gì?"
+    correctAnswer: "Khúc xạ"
+    wrongAnswer: "Bay hơi"
+  - id: science-101
+    question: "Ánh sáng bị hắt lại khi gặp mặt gương gọi là gì?"
+    correctAnswer: "Phản xạ"
+    wrongAnswer: "Nóng chảy"
+  - id: science-102
+    question: "Thấu kính hội tụ có thể dùng trong dụng cụ nào?"
+    correctAnswer: "Kính lúp"
+    wrongAnswer: "Nhiệt kế thủy ngân"
+  - id: science-103
+    question: "Nhiệt kế dùng để đo đại lượng nào?"
+    correctAnswer: "Nhiệt độ"
+    wrongAnswer: "Khối lượng"
+  - id: science-104
+    question: "Nhiệt thường truyền tự phát từ đâu sang đâu?"
+    correctAnswer: "Nơi nóng sang nơi lạnh"
+    wrongAnswer: "Nơi lạnh sang nơi nóng mà không cần tác động"
+  - id: science-105
+    question: "Kim loại thường dẫn nhiệt tốt hơn vật liệu nào?"
+    correctAnswer: "Gỗ khô"
+    wrongAnswer: "Đồng"
+  - id: science-106
+    question: "Đồng thường dẫn điện tốt hơn vật liệu nào?"
+    correctAnswer: "Nhựa"
+    wrongAnswer: "Bạc"
+  - id: science-107
+    question: "Vật liệu thường dùng bọc cách điện dây dẫn là gì?"
+    correctAnswer: "Nhựa"
+    wrongAnswer: "Đồng trần"
+  - id: science-108
+    question: "Mạch điện kín có thể cho dòng điện chạy qua khi có nguồn không?"
+    correctAnswer: "Có"
+    wrongAnswer: "Không"
+  - id: science-109
+    question: "Pin cung cấp dạng năng lượng nào cho mạch?"
+    correctAnswer: "Điện năng"
+    wrongAnswer: "Chỉ cơ năng do gió"
+  - id: science-110
+    question: "Nam châm có hai cực thường gọi là gì?"
+    correctAnswer: "Bắc và Nam"
+    wrongAnswer: "Đông và Tây"
+  - id: science-111
+    question: "Hai cực cùng tên của nam châm tương tác thế nào?"
+    correctAnswer: "Đẩy nhau"
+    wrongAnswer: "Hút nhau"
+  - id: science-112
+    question: "Hai cực khác tên của nam châm tương tác thế nào?"
+    correctAnswer: "Hút nhau"
+    wrongAnswer: "Đẩy nhau"
+  - id: science-113
+    question: "Sự chuyển từ rắn sang lỏng gọi là gì?"
+    correctAnswer: "Nóng chảy"
+    wrongAnswer: "Đông đặc"
+  - id: science-114
+    question: "Sự chuyển từ lỏng sang rắn gọi là gì?"
+    correctAnswer: "Đông đặc"
+    wrongAnswer: "Bay hơi"
+  - id: science-115
+    question: "Sự chuyển từ lỏng sang hơi gọi là gì?"
+    correctAnswer: "Hóa hơi"
+    wrongAnswer: "Ngưng tụ"
+  - id: science-116
+    question: "Sự chuyển từ hơi sang lỏng gọi là gì?"
+    correctAnswer: "Ngưng tụ"
+    wrongAnswer: "Nóng chảy"
+  - id: science-117
+    question: "Nước tinh khiết đóng băng ở khoảng bao nhiêu độ C tại áp suất khí quyển chuẩn?"
+    correctAnswer: "0"
+    wrongAnswer: "100"
+  - id: science-118
+    question: "Nước tinh khiết sôi ở khoảng bao nhiêu độ C tại áp suất khí quyển chuẩn?"
+    correctAnswer: "100"
+    wrongAnswer: "0"
+  - id: science-119
+    question: "Áp suất khí quyển giảm thì nhiệt độ sôi của nước thường thế nào?"
+    correctAnswer: "Giảm"
+    wrongAnswer: "Tăng"
+  - id: science-120
+    question: "Vật nổi trong chất lỏng chịu lực đẩy hướng nào?"
+    correctAnswer: "Từ dưới lên"
+    wrongAnswer: "Chỉ từ trên xuống"
+  - id: science-121
+    question: "Đơn vị cơ bản cấu tạo cơ thể sống là gì?"
+    correctAnswer: "Tế bào"
+    wrongAnswer: "Hành tinh"
+  - id: science-122
+    question: "Nhân tế bào nhân thực chứa phần lớn vật chất di truyền nào?"
+    correctAnswer: "DNA"
+    wrongAnswer: "Cát"
+  - id: science-123
+    question: "DNA liên quan chủ yếu đến chức năng nào?"
+    correctAnswer: "Lưu giữ thông tin di truyền"
+    wrongAnswer: "Đo huyết áp"
+  - id: science-124
+    question: "Gene là đơn vị gắn với điều gì?"
+    correctAnswer: "Thông tin di truyền"
+    wrongAnswer: "Chỉ màu đất"
+  - id: science-125
+    question: "Tim có chức năng chính nào?"
+    correctAnswer: "Bơm máu"
+    wrongAnswer: "Tiêu hóa thức ăn"
+  - id: science-126
+    question: "Phổi có chức năng chính nào?"
+    correctAnswer: "Trao đổi khí"
+    wrongAnswer: "Lọc nước tiểu"
+  - id: science-127
+    question: "Thận có chức năng nổi bật nào?"
+    correctAnswer: "Lọc máu và tạo nước tiểu"
+    wrongAnswer: "Bơm máu đi khắp cơ thể"
+  - id: science-128
+    question: "Dạ dày thuộc hệ cơ quan nào?"
+    correctAnswer: "Tiêu hóa"
+    wrongAnswer: "Hô hấp"
+  - id: science-129
+    question: "Ruột non có vai trò nổi bật nào?"
+    correctAnswer: "Hấp thu chất dinh dưỡng"
+    wrongAnswer: "Bơm máu"
+  - id: science-130
+    question: "Não thuộc hệ cơ quan nào?"
+    correctAnswer: "Thần kinh"
+    wrongAnswer: "Tiêu hóa"
+  - id: science-131
+    question: "Cơ quan cảm nhận ánh sáng là gì?"
+    correctAnswer: "Mắt"
+    wrongAnswer: "Tai"
+  - id: science-132
+    question: "Cơ quan giúp nghe âm thanh là gì?"
+    correctAnswer: "Tai"
+    wrongAnswer: "Mũi"
+  - id: science-133
+    question: "Da có vai trò nào?"
+    correctAnswer: "Bảo vệ cơ thể và cảm giác"
+    wrongAnswer: "Bơm máu"
+  - id: science-134
+    question: "Xương có vai trò nổi bật nào?"
+    correctAnswer: "Nâng đỡ và bảo vệ"
+    wrongAnswer: "Tạo ánh sáng"
+  - id: science-135
+    question: "Cơ giúp cơ thể làm gì?"
+    correctAnswer: "Vận động"
+    wrongAnswer: "Quang hợp"
+  - id: science-136
+    question: "Hồng cầu có vai trò nổi bật nào?"
+    correctAnswer: "Vận chuyển oxy"
+    wrongAnswer: "Tiêu hóa tinh bột"
+  - id: science-137
+    question: "Hemoglobin có nhiều trong tế bào nào?"
+    correctAnswer: "Hồng cầu"
+    wrongAnswer: "Tế bào biểu bì lá"
+  - id: science-138
+    question: "Bạch cầu tham gia chủ yếu vào việc gì?"
+    correctAnswer: "Bảo vệ cơ thể"
+    wrongAnswer: "Tạo men tiêu hóa trong dạ dày"
+  - id: science-139
+    question: "Tiểu cầu tham gia quá trình nào?"
+    correctAnswer: "Đông máu"
+    wrongAnswer: "Quang hợp"
+  - id: science-140
+    question: "Người trưởng thành có tim thường gồm mấy ngăn?"
+    correctAnswer: "4"
+    wrongAnswer: "2"
+  - id: science-141
+    question: "Khí cần cho hô hấp hiếu khí của người là gì?"
+    correctAnswer: "Oxy"
+    wrongAnswer: "Heli"
+  - id: science-142
+    question: "Khí người thở ra có tỷ lệ cao hơn so với hít vào là gì?"
+    correctAnswer: "Carbon dioxide"
+    wrongAnswer: "Oxy"
+  - id: science-143
+    question: "Cây xanh quang hợp cần nguồn năng lượng nào?"
+    correctAnswer: "Ánh sáng"
+    wrongAnswer: "Âm thanh"
+  - id: science-144
+    question: "Sắc tố xanh phổ biến ở lá cây gọi là gì?"
+    correctAnswer: "Diệp lục"
+    wrongAnswer: "Hemoglobin"
+  - id: science-145
+    question: "Trong quang hợp, cây thường lấy khí nào từ không khí?"
+    correctAnswer: "Carbon dioxide"
+    wrongAnswer: "Heli"
+  - id: science-146
+    question: "Quang hợp ở cây xanh thường giải phóng khí nào?"
+    correctAnswer: "Oxy"
+    wrongAnswer: "Nitơ"
+  - id: science-147
+    question: "Rễ cây hấp thu chủ yếu gì từ đất?"
+    correctAnswer: "Nước và muối khoáng"
+    wrongAnswer: "Ánh sáng trực tiếp"
+  - id: science-148
+    question: "Lá cây là nơi diễn ra mạnh quá trình nào?"
+    correctAnswer: "Quang hợp"
+    wrongAnswer: "Nghiền thức ăn bằng răng"
+  - id: science-149
+    question: "Khí khổng trên lá góp phần thực hiện việc gì?"
+    correctAnswer: "Trao đổi khí và thoát hơi nước"
+    wrongAnswer: "Tạo xương"
+  - id: science-150
+    question: "Hoa là cơ quan gắn với quá trình nào ở thực vật có hoa?"
+    correctAnswer: "Sinh sản"
+    wrongAnswer: "Bơm máu"
+  - id: science-151
+    question: "Hạt có thể phát triển thành gì trong điều kiện phù hợp?"
+    correctAnswer: "Cây mới"
+    wrongAnswer: "Một viên đá"
+  - id: science-152
+    question: "Quả thường phát triển từ bộ phận nào của hoa sau thụ tinh?"
+    correctAnswer: "Bầu nhụy"
+    wrongAnswer: "Cánh hoa"
+  - id: science-153
+    question: "Thụ phấn là sự chuyển hạt phấn đến đâu?"
+    correctAnswer: "Đầu nhụy"
+    wrongAnswer: "Đầu rễ"
+  - id: science-154
+    question: "Ong có thể giúp cây thực hiện quá trình nào?"
+    correctAnswer: "Thụ phấn"
+    wrongAnswer: "Đông máu"
+  - id: science-155
+    question: "Cá heo thuộc nhóm động vật nào?"
+    correctAnswer: "Thú"
+    wrongAnswer: "Cá sụn"
+  - id: science-156
+    question: "Cá mập thuộc nhóm nào?"
+    correctAnswer: "Cá"
+    wrongAnswer: "Thú"
+  - id: science-157
+    question: "Dơi thuộc nhóm động vật nào?"
+    correctAnswer: "Thú"
+    wrongAnswer: "Chim"
+  - id: science-158
+    question: "Chim cánh cụt thuộc nhóm nào?"
+    correctAnswer: "Chim"
+    wrongAnswer: "Thú"
+  - id: science-159
+    question: "Cá voi hô hấp chủ yếu bằng gì?"
+    correctAnswer: "Phổi"
+    wrongAnswer: "Mang"
+  - id: science-160
+    question: "Cá thông thường hô hấp chủ yếu bằng gì?"
+    correctAnswer: "Mang"
+    wrongAnswer: "Phổi như cá voi"
+  - id: science-161
+    question: "Côn trùng thường có mấy chân?"
+    correctAnswer: "6"
+    wrongAnswer: "8"
+  - id: science-162
+    question: "Nhện thường có mấy chân?"
+    correctAnswer: "8"
+    wrongAnswer: "6"
+  - id: science-163
+    question: "Côn trùng thường có cơ thể chia thành mấy phần chính?"
+    correctAnswer: "3"
+    wrongAnswer: "2"
+  - id: science-164
+    question: "Ếch thuộc nhóm động vật nào?"
+    correctAnswer: "Lưỡng cư"
+    wrongAnswer: "Bò sát"
+  - id: science-165
+    question: "Cá sấu thuộc nhóm nào?"
+    correctAnswer: "Bò sát"
+    wrongAnswer: "Lưỡng cư"
+  - id: science-166
+    question: "Rùa thuộc nhóm nào?"
+    correctAnswer: "Bò sát"
+    wrongAnswer: "Chim"
+  - id: science-167
+    question: "Bướm trưởng thành phát triển từ giai đoạn ấu trùng thường gọi là gì?"
+    correctAnswer: "Sâu bướm"
+    wrongAnswer: "Nòng nọc"
+  - id: science-168
+    question: "Nòng nọc là giai đoạn phát triển của nhóm nào?"
+    correctAnswer: "Ếch nhái"
+    wrongAnswer: "Chim"
+  - id: science-169
+    question: "Động vật có xương sống có đặc điểm nào?"
+    correctAnswer: "Có cột sống"
+    wrongAnswer: "Luôn không có bộ xương"
+  - id: science-170
+    question: "Giun đất là động vật có hay không có xương sống?"
+    correctAnswer: "Không có xương sống"
+    wrongAnswer: "Có xương sống"
+  - id: science-171
+    question: "Vi khuẩn là sinh vật có cấu tạo cơ bản như thế nào?"
+    correctAnswer: "Đơn bào"
+    wrongAnswer: "Luôn là động vật có xương sống"
+  - id: science-172
+    question: "Virus có cấu tạo tế bào hoàn chỉnh không?"
+    correctAnswer: "Không"
+    wrongAnswer: "Có"
+  - id: science-173
+    question: "Nấm có quang hợp như cây xanh không?"
+    correctAnswer: "Không"
+    wrongAnswer: "Có"
+  - id: science-174
+    question: "Nấm thường lấy chất dinh dưỡng bằng cách nào?"
+    correctAnswer: "Hấp thu chất hữu cơ"
+    wrongAnswer: "Tự tạo thức ăn nhờ diệp lục"
+  - id: science-175
+    question: "Sinh vật sản xuất trong nhiều hệ sinh thái là gì?"
+    correctAnswer: "Cây xanh"
+    wrongAnswer: "Hổ"
+  - id: science-176
+    question: "Động vật ăn cỏ thường thuộc nhóm nào trong chuỗi thức ăn?"
+    correctAnswer: "Sinh vật tiêu thụ"
+    wrongAnswer: "Sinh vật sản xuất"
+  - id: science-177
+    question: "Vi khuẩn và nấm phân giải góp phần làm gì?"
+    correctAnswer: "Phân hủy chất hữu cơ"
+    wrongAnswer: "Tạo ra đá từ ánh sáng"
+  - id: science-178
+    question: "Chuỗi thức ăn thể hiện quan hệ chủ yếu nào?"
+    correctAnswer: "Dinh dưỡng"
+    wrongAnswer: "Màu sắc"
+  - id: science-179
+    question: "Hệ sinh thái gồm sinh vật và yếu tố nào nữa?"
+    correctAnswer: "Môi trường vô sinh"
+    wrongAnswer: "Chỉ tên các loài"
+  - id: science-180
+    question: "Đa dạng sinh học nói đến điều gì?"
+    correctAnswer: "Sự đa dạng của sinh vật và hệ sinh thái"
+    wrongAnswer: "Chỉ số lượng đá"
+  - id: science-181
+    question: "Quần thể sinh vật gồm các cá thể thuộc mấy loài?"
+    correctAnswer: "Một loài"
+    wrongAnswer: "Luôn nhiều loài"
+  - id: science-182
+    question: "Quần xã sinh vật gồm gì?"
+    correctAnswer: "Nhiều quần thể thuộc các loài khác nhau"
+    wrongAnswer: "Chỉ một cá thể"
+  - id: science-183
+    question: "Cây xương rồng thích nghi nổi bật với môi trường nào?"
+    correctAnswer: "Khô hạn"
+    wrongAnswer: "Ngập nước quanh năm"
+  - id: science-184
+    question: "Lá biến thành gai ở xương rồng giúp giảm điều gì?"
+    correctAnswer: "Mất nước"
+    wrongAnswer: "Khả năng bảo vệ"
+  - id: science-185
+    question: "Rừng có vai trò nào với đất?"
+    correctAnswer: "Giảm xói mòn"
+    wrongAnswer: "Luôn làm đất mất nhanh hơn"
+  - id: science-186
+    question: "Nguồn năng lượng tái tạo nào đến từ Mặt Trời?"
+    correctAnswer: "Năng lượng mặt trời"
+    wrongAnswer: "Than đá"
+  - id: science-187
+    question: "Năng lượng gió có tái tạo được không?"
+    correctAnswer: "Có"
+    wrongAnswer: "Không"
+  - id: science-188
+    question: "Than đá là nguồn năng lượng tái tạo nhanh hay không tái tạo theo thời gian đời người?"
+    correctAnswer: "Không tái tạo"
+    wrongAnswer: "Tái tạo rất nhanh"
+  - id: science-189
+    question: "Khí nhà kính gia tăng có thể làm nhiệt độ trung bình toàn cầu thế nào?"
+    correctAnswer: "Tăng"
+    wrongAnswer: "Luôn giảm"
+  - id: science-190
+    question: "Tái chế giúp giảm điều gì?"
+    correctAnswer: "Lượng rác và nhu cầu nguyên liệu mới"
+    wrongAnswer: "Mọi dạng năng lượng về không"
+  - id: science-191
+    question: "Lớp rắn ngoài cùng của Trái Đất gọi là gì?"
+    correctAnswer: "Vỏ Trái Đất"
+    wrongAnswer: "Lõi trong"
+  - id: science-192
+    question: "Phần lớn bề mặt Trái Đất được bao phủ bởi gì?"
+    correctAnswer: "Nước"
+    wrongAnswer: "Cát sa mạc"
+  - id: science-193
+    question: "Đại dương lớn nhất trên Trái Đất là gì?"
+    correctAnswer: "Thái Bình Dương"
+    wrongAnswer: "Bắc Băng Dương"
+  - id: science-194
+    question: "Đá nóng chảy phun ra ngoài núi lửa được gọi là gì?"
+    correctAnswer: "Dung nham"
+    wrongAnswer: "Băng hà"
+  - id: science-195
+    question: "Thiết bị ghi lại dao động do động đất gọi là gì?"
+    correctAnswer: "Máy địa chấn"
+    wrongAnswer: "Kính hiển vi"
+  - id: science-196
+    question: "Quả địa cầu là mô hình của thiên thể nào?"
+    correctAnswer: "Trái Đất"
+    wrongAnswer: "Mặt Trời"
+  - id: science-197
+    question: "Đá trầm tích thường hình thành từ quá trình nào?"
+    correctAnswer: "Lắng đọng và gắn kết vật liệu"
+    wrongAnswer: "Đóng băng ánh sáng"
+  - id: science-198
+    question: "Đường đồng mức trên bản đồ nối các điểm có cùng đại lượng nào?"
+    correctAnswer: "Độ cao"
+    wrongAnswer: "Nhiệt độ cơ thể"
+  - id: science-199
+    question: "Sự phá hủy đá tại chỗ bởi tác động tự nhiên được gọi là gì?"
+    correctAnswer: "Phong hóa"
+    wrongAnswer: "Quang hợp"
+  - id: science-200
+    question: "Thủy triều trên Trái Đất chịu tác động chủ yếu của lực hút từ đâu?"
+    correctAnswer: "Mặt Trăng và Mặt Trời"
+    wrongAnswer: "Sao Hỏa và Sao Kim"

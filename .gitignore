@@ -35,6 +35,15 @@
 ExportedObj/
 .consulo/
 *.csproj
+!/Tests/LivingChess/LivingChessTests.csproj
+!/Tests/GlassBridge/GlassBridgeTests.csproj
+!/Tests/GlassBridgeNetworkUtf8/Utf8Test.csproj
+/Tests/GlassBridgeNetworkUtf8/bin/
+/Tests/GlassBridgeNetworkUtf8/obj/
+/Tests/GlassBridge/bin/
+/Tests/GlassBridge/obj/
+/Tests/LivingChess/bin/
+/Tests/LivingChess/obj/
 *.unityproj
 *.sln
 *.suo

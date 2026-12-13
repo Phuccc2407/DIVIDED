@@ -1,4 +1,3 @@
-using System.Collections;
 using PurrNet;
 using UnityEngine;
 
@@ -12,16 +11,10 @@ public class ClockPuzzleManager : PuzzleBase
 
     [SerializeField] int[] correctHours = {3,7,11,2,9};
 
-    protected override void OnSpawned()
-    {
-        if (!isServer)
-            return;
-    }
-
-    [ServerRpc]
+    [ServerRpc(requireOwnership: false)]
     public void RotateControlClock(int controlIndex)
     {
-        if (controlIndex < 0 || controlIndex >= mapping.Length)
+        if (solved || controlIndex < 0 || controlIndex >= mapping.Length)
             return;
 
         int targetIndex = mapping[controlIndex];
@@ -46,7 +39,7 @@ public class ClockPuzzleManager : PuzzleBase
                 return;
         }
 
-        SolvePuzzle();
+        SolvePuzzle(returnToHub: true);
         Debug.Log("Clock Puzzle Solved!");
     }
 

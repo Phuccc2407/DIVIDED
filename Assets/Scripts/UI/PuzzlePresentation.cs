@@ -8,6 +8,7 @@ using UnityEngine.UI;
 [DefaultExecutionOrder(-300)]
 public class PuzzlePresentation : MonoBehaviour
 {
+    public static bool EndingOwnsInput { get; private set; }
     [Serializable]
     private class TextStyle
     {
@@ -227,6 +228,7 @@ public class PuzzlePresentation : MonoBehaviour
     {
         if (endingActive) return;
         endingActive = true;
+        EndingOwnsInput = true;
         previousBlocked = PlayerInputBlocker.IsBlocked;
         previousCursorLock = Cursor.lockState;
         previousCursorVisible = Cursor.visible;
@@ -295,6 +297,7 @@ public class PuzzlePresentation : MonoBehaviour
             BackgroundMusic.ResumeAfterEnding();
         }
         endingActive = false;
+        EndingOwnsInput = false;
     }
 
     private void OnDisable()

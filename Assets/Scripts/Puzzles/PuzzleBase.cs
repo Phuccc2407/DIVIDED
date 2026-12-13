@@ -10,7 +10,7 @@ public abstract class PuzzleBase : NetworkBehaviour
         Debug.Log(name + " activated");
     }
 
-    protected void SolvePuzzle()
+    protected void SolvePuzzle(bool returnToHub = false)
     {
         if (!isServer)
             return;
@@ -20,8 +20,12 @@ public abstract class PuzzleBase : NetworkBehaviour
 
         solved = true;
 
-        if (LevelSelectionManager.Instance != null && LevelSelectionManager.Instance.NotifyPuzzleCompleted(this))
+        var levels = LevelSelectionManager.Instance;
+        if (levels != null && levels.NotifyPuzzleCompleted(this))
+        {
+            if (returnToHub) levels.ReturnPlayersToHub();
             return;
+        }
         if (AllPuzzleManager.Instance != null) AllPuzzleManager.Instance.PuzzleSolved(this);
     }
 }

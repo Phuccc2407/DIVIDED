@@ -3,6 +3,8 @@ using DG.Tweening;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using PurrNet;
 
 public sealed class SettingsView : MonoBehaviour
 {
@@ -22,6 +24,37 @@ public sealed class SettingsView : MonoBehaviour
     private SettingsManager settings;
     private Tween currentTween;
     private bool isOpen;
+    private bool quittingToLobby;
+
+    public void CompleteCurrentPuzzle()
+    {
+        var levels = LevelSelectionManager.Instance;
+        if (quittingToLobby || levels == null || levels.CurrentLevelIndex < 0) return;
+        int current = levels.CurrentLevelIndex;
+        CloseSettings();
+        levels.RequestCompleteCurrentPuzzle(current);
+    }
+
+    public void QuitToLobby()
+    {
+        if (quittingToLobby) return;
+        if (!Application.CanStreamedLevelBeLoaded("LobbySample"))
+        {
+            Debug.LogError("Add LobbySample to the build's Scene List before using Quit To Lobby.", this);
+            return;
+        }
+        quittingToLobby = true;
+        currentTween?.Kill();
+        if (NetworkManager.main != null)
+        {
+            NetworkManager.main.StopClient();
+            NetworkManager.main.StopServer();
+        }
+        PlayerInputBlocker.SetBlocked(false);
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        SceneManager.LoadScene("LobbySample");
+    }
 
     private void Awake()
     {
@@ -77,6 +110,8 @@ public sealed class SettingsView : MonoBehaviour
 
     private void Update()
     {
+        if (PuzzlePresentation.EndingOwnsInput) return;
+        if (ChessDemoUI.ConsumesInput || LivingChessPlayerView.ConsumesInput || GlassBridgeSubjectPicker.ConsumesInput) return;
         if (!PlayerController.IsLocalPlayerSpawned)
         {
             if (isOpen)
@@ -99,6 +134,8 @@ public sealed class SettingsView : MonoBehaviour
 
     public void ToggleSettings()
     {
+        if (PuzzlePresentation.EndingOwnsInput) return;
+        if (ChessDemoUI.ConsumesInput || LivingChessPlayerView.ConsumesInput || GlassBridgeSubjectPicker.ConsumesInput) return;
         SetOpen(!isOpen);
     }
 
@@ -148,6 +185,8 @@ public sealed class SettingsView : MonoBehaviour
 
     private void ApplyCursorState()
     {
+        if (PuzzlePresentation.EndingOwnsInput) return;
+        if (ChessDemoUI.ConsumesInput || LivingChessPlayerView.ConsumesInput || GlassBridgeSubjectPicker.ConsumesInput) return;
         Cursor.lockState = isOpen
             ? CursorLockMode.None
             : CursorLockMode.Locked;
@@ -211,7 +250,7 @@ public sealed class SettingsView : MonoBehaviour
 
         PlayerInputBlocker.SetBlocked(false);
 
-        Cursor.visible = false;
-        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = quittingToLobby;
+        Cursor.lockState = quittingToLobby ? CursorLockMode.None : CursorLockMode.Locked;
     }
 }

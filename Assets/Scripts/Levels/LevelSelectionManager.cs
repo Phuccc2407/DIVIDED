@@ -29,23 +29,60 @@ public class LevelSelectionManager : NetworkBehaviour
     [SerializeField] private Transform hubSecondPlayer;
     [SerializeField] private List<GlassBridgePuzzleManager> glassBridgePuzzles = new List<GlassBridgePuzzleManager>();
     [SerializeField] private List<TheatrePuzzleManager> theatrePuzzles = new List<TheatrePuzzleManager>();
+    [SerializeField] private LivingChessPuzzleManager livingChessPuzzle;
     [Header("Puzzle announcements and ending")]
     [SerializeField] private PuzzlePresentation presentation;
     [SerializeField] private List<PuzzleChapter> chapters = new List<PuzzleChapter> {
         new PuzzleChapter { number = 1, levelIndex = 0, title = "THE THIRTEENTH HOUR" },
-        new PuzzleChapter { number = 2, levelIndex = 1, title = "THE ALCHEMIST'S OATH" },
+        new PuzzleChapter { number = 2, levelIndex = 1, title = "THE LIVING CHESS" },
         new PuzzleChapter { number = 3, levelIndex = 2, title = "A STEP FROM OBLIVION" },
         new PuzzleChapter { number = 4, levelIndex = 3, title = "THE SILENT ENCORE" }
     };
     private readonly PuzzleProgress progress = new PuzzleProgress();
     private bool endingActive;
+    private LastRollCallRoom lastRollCall;
+    public Transform HubEntry => hubFirstPlayer;
+
+    public int RegisterLastRollCall(LastRollCallRoom room, Transform first, Transform second)
+    {
+        lastRollCall = room;
+        int index = levelSpawns.Count;
+        levelSpawns.Add(new LevelSpawn { firstPlayer = first, secondPlayer = second });
+        chapters.Add(new PuzzleChapter { number = 5, levelIndex = index, title = "THE LAST ROLL CALL", puzzle = room });
+        return index;
+    }
     public int CompletedPuzzleMask { get; private set; }
+    public int CurrentLevelIndex { get; private set; } = -1;
+
+    [ObserversRpc(runLocally: true, bufferLast: true)]
+    private void SetCurrentLevel(int index) => CurrentLevelIndex = index;
+
+    [ServerRpc(requireOwnership: false)]
+    public void RequestCompleteCurrentPuzzle(int expectedLevelIndex)
+    {
+        // Reject stale clicks, hub clicks, and attempts to complete a different room.
+        if (endingActive || expectedLevelIndex < 0 || expectedLevelIndex != CurrentLevelIndex
+            || IsLevelCompleted(CurrentLevelIndex)) return;
+        foreach (var chapter in chapters)
+        {
+            if (chapter.levelIndex != CurrentLevelIndex) continue;
+            if (chapter.puzzle == null)
+            {
+                Debug.LogWarning("Assign this chapter's Puzzle reference before using Complete Current Puzzle.", this);
+                return;
+            }
+            chapter.puzzle.solved = true;
+            NotifyPuzzleCompleted(chapter.puzzle);
+            ReturnPlayersToHub();
+            return;
+        }
+    }
 
     public bool IsLevelCompleted(int levelIndex)
     {
         int mask = isServer ? progress.CompletedMask : CompletedPuzzleMask;
         foreach (var chapter in chapters)
-            if (chapter.levelIndex == levelIndex && chapter.number >= 1 && chapter.number <= 4
+            if (chapter.levelIndex == levelIndex && chapter.number >= 1 && chapter.number <= 5
                 && (mask & (1 << (chapter.number - 1))) != 0) return true;
         return false;
     }
@@ -64,6 +101,7 @@ public class LevelSelectionManager : NetworkBehaviour
         if (!isServer) return;
         progress.Reset();
         endingActive = false;
+        SetCurrentLevel(-1);
         PublishProgress(0, false);
     }
 
@@ -89,6 +127,9 @@ public class LevelSelectionManager : NetworkBehaviour
             Debug.LogWarning($"Rejected level request {levelIndex}: no matching spawn points.", this);
             return;
         }
+        if (livingChessPuzzle == null) livingChessPuzzle = LivingChessPuzzleManager.Instance;
+        if (livingChessPuzzle != null && levelIndex == livingChessPuzzle.levelIndex && CurrentLevelIndex == levelIndex)
+            return;
 
         RefreshPlayers();
         if (players.Count == 0)
@@ -97,12 +138,15 @@ public class LevelSelectionManager : NetworkBehaviour
             return;
         }
 
+        SetCurrentLevel(levelIndex);
         TeleportPlayers(levelIndex);
-        PlayLevelMusic(levelIndex);
+        if (lastRollCall == null || levelIndex != lastRollCall.LevelIndex) PlayLevelMusic(levelIndex);
         foreach (var bridge in glassBridgePuzzles)
             if (bridge != null) bridge.OnLevelEntered(levelIndex);
         foreach (var theatre in theatrePuzzles)
             if (theatre != null) theatre.OnLevelEntered(levelIndex);
+        if (livingChessPuzzle != null) livingChessPuzzle.OnLevelEntered(levelIndex);
+        if (lastRollCall != null) lastRollCall.OnLevelEntered(levelIndex);
         if (announce)
             foreach (var chapter in chapters)
                 if (chapter.levelIndex == levelIndex)
@@ -131,12 +175,15 @@ public class LevelSelectionManager : NetworkBehaviour
             Debug.LogError("Assign Hub First Player and Hub Second Player on LevelSelectionManager. Hub return does not use puzzle level indices.", this);
             return;
         }
+        if (lastRollCall != null) lastRollCall.OnLevelEntered(-1);
+        SetCurrentLevel(-1);
         TeleportPlayersToHub();
         PlayHubMusic();
         foreach (var bridge in glassBridgePuzzles)
             if (bridge != null) bridge.OnLevelEntered(-1);
         foreach (var theatre in theatrePuzzles)
             if (theatre != null) theatre.OnLevelEntered(-1);
+        if (livingChessPuzzle != null) livingChessPuzzle.OnLevelEntered(-1);
     }
 
     [Obsolete("Hub uses its own spawn references. Call ReturnPlayersToHub() instead.")]
@@ -157,15 +204,16 @@ public class LevelSelectionManager : NetworkBehaviour
     public bool NotifyPuzzleCompleted(PuzzleBase puzzle)
     {
         if (!isServer || puzzle == null) return false;
-        int fallbackNumber = puzzle is ClockPuzzleManager ? 1 : puzzle is PotionPuzzleManager ? 2
+        int fallbackNumber = puzzle is ClockPuzzleManager ? 1 : puzzle is PotionPuzzleManager || puzzle is LivingChessPuzzleManager ? 2
             : puzzle is GlassBridgePuzzleManager ? 3 : puzzle is TheatrePuzzleManager ? 4 : 0;
         foreach (var chapter in chapters)
         {
             if (chapter.puzzle != puzzle && !(chapter.puzzle == null && chapter.number == fallbackNumber)) continue;
+            bool wasComplete = progress.AllCompleted;
             bool firstCompletion = progress.TryComplete(chapter.number);
             ShowChapter(chapter.number, chapter.title, true);
             if (!firstCompletion) return true;
-            endingActive = progress.AllCompleted;
+            endingActive |= !wasComplete && progress.AllCompleted;
             PublishProgress(progress.CompletedMask, endingActive);
             return true;
         }

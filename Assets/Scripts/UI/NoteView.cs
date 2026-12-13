@@ -6,7 +6,9 @@ using UnityEngine.UI;
 public class NoteView : View
 {
     [SerializeField] private RawImage noteImage;
-    bool justOpened;
+    private bool isOpen;
+    private int openedFrame;
+    private bool previousBlocked;
 
     void Awake()
     {
@@ -20,12 +22,7 @@ public class NoteView : View
 
     void Update()
     {
-        if (justOpened)
-        {
-            justOpened = false;
-            return;
-        }
-
+        if (!isOpen || Time.frameCount <= openedFrame || Keyboard.current == null) return;
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
             Close();
@@ -37,18 +34,31 @@ public class NoteView : View
         var manager = InstanceHandler.GetInstance<GameViewManager>();
         manager.HideView<NoteView>();
 
-        PlayerInputBlocker.SetBlocked(false);
+        // Keep this E press from reopening the note in PlayerInteractor.LateUpdate.
+        StartCoroutine(RestoreInputAfterClose());
+    }
+
+    private System.Collections.IEnumerator RestoreInputAfterClose()
+    {
+        PlayerInputBlocker.SetBlocked(true);
+        yield return new WaitForEndOfFrame();
+        if (!isOpen) PlayerInputBlocker.SetBlocked(previousBlocked);
     }
 
     public override void OnShow()
     {
-        justOpened = true;
+        if (!isOpen) previousBlocked = PlayerInputBlocker.IsBlocked;
+        isOpen = true;
+        openedFrame = Time.frameCount;
+        PlayerInputBlocker.SetBlocked(true);
         canvasGroup.alpha = 1f;
         canvasGroup.blocksRaycasts = true;
     }
 
     public override void OnHide()
     {
+        if (isOpen) PlayerInputBlocker.SetBlocked(previousBlocked);
+        isOpen = false;
         canvasGroup.alpha = 0f;
         canvasGroup.blocksRaycasts = false;
     }

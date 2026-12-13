@@ -1,0 +1,821 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fdd866ef8d0558aa259678970231f86, type: 3}
+  m_Name: History
+  m_EditorClassIdentifier: Assembly-CSharp::GlassBridgeQuestionSet
+  subjectId: history
+  title: "Lịch sử"
+  description: "Việt Nam và thế giới"
+  referenceUrls:
+  - "https://mofa.gov.vn/lich-su1"
+  - "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxiii.-nuoc-viet-nam-moi.html"
+  questions:
+  - id: history-001
+    question: "Ai đọc Tuyên ngôn Độc lập ngày 2/9/1945?"
+    correctAnswer: "Hồ Chí Minh"
+    wrongAnswer: "Võ Nguyên Giáp"
+  - id: history-002
+    question: "Chiến thắng Điện Biên Phủ diễn ra năm nào?"
+    correctAnswer: "1954"
+    wrongAnswer: "1975"
+  - id: history-003
+    question: "Vua nào dời đô ra Thăng Long năm 1010?"
+    correctAnswer: "Lý Thái Tổ"
+    wrongAnswer: "Trần Thái Tông"
+  - id: history-004
+    question: "Ai chỉ huy trận Bạch Đằng năm 938?"
+    correctAnswer: "Ngô Quyền"
+    wrongAnswer: "Lê Lợi"
+  - id: history-005
+    question: "Chiến thắng Bạch Đằng của Trần Hưng Đạo diễn ra năm nào?"
+    correctAnswer: "1288"
+    wrongAnswer: "938"
+  - id: history-006
+    question: "Ai lãnh đạo khởi nghĩa Lam Sơn?"
+    correctAnswer: "Lê Lợi"
+    wrongAnswer: "Nguyễn Huệ"
+  - id: history-007
+    question: "Khởi nghĩa Lam Sơn bắt đầu năm nào?"
+    correctAnswer: "1418"
+    wrongAnswer: "1428"
+  - id: history-008
+    question: "Khởi nghĩa Hai Bà Trưng bùng nổ năm nào?"
+    correctAnswer: "40"
+    wrongAnswer: "248"
+  - id: history-009
+    question: "Bà Triệu khởi nghĩa vào thế kỷ nào?"
+    correctAnswer: "Thế kỷ III"
+    wrongAnswer: "Thế kỷ X"
+  - id: history-010
+    question: "Tên thật của Lý Thái Tổ là gì?"
+    correctAnswer: "Lý Công Uẩn"
+    wrongAnswer: "Lý Công Kiệt"
+  - id: history-011
+    question: "Ai dẹp loạn 12 sứ quân?"
+    correctAnswer: "Đinh Bộ Lĩnh"
+    wrongAnswer: "Trần Quốc Tuấn"
+  - id: history-012
+    question: "Quốc hiệu Đại Cồ Việt gắn với triều đại nào?"
+    correctAnswer: "Nhà Đinh"
+    wrongAnswer: "Nhà Trần"
+  - id: history-013
+    question: "Kinh đô nhà Đinh đặt ở đâu?"
+    correctAnswer: "Hoa Lư"
+    wrongAnswer: "Phú Xuân"
+  - id: history-014
+    question: "Hoa Lư thuộc tỉnh nào hiện nay?"
+    correctAnswer: "Ninh Bình"
+    wrongAnswer: "Bắc Ninh"
+  - id: history-015
+    question: "Quốc hiệu Đại Việt được đặt năm nào?"
+    correctAnswer: "1054"
+    wrongAnswer: "1010"
+  - id: history-016
+    question: "Ai là vị vua đầu tiên của nhà Trần?"
+    correctAnswer: "Trần Thái Tông"
+    wrongAnswer: "Trần Nhân Tông"
+  - id: history-017
+    question: "Ai là người sáng lập nhà Nguyễn?"
+    correctAnswer: "Gia Long"
+    wrongAnswer: "Minh Mạng"
+  - id: history-018
+    question: "Nhà Nguyễn được thành lập năm nào?"
+    correctAnswer: "1802"
+    wrongAnswer: "1789"
+  - id: history-019
+    question: "Kinh đô nhà Nguyễn đặt ở đâu?"
+    correctAnswer: "Huế"
+    wrongAnswer: "Cổ Loa"
+  - id: history-020
+    question: "Ai là vị vua cuối cùng của nhà Nguyễn?"
+    correctAnswer: "Bảo Đại"
+    wrongAnswer: "Tự Đức"
+  - id: history-021
+    question: "Vua Quang Trung có tên thật là gì?"
+    correctAnswer: "Nguyễn Huệ"
+    wrongAnswer: "Nguyễn Ánh"
+  - id: history-022
+    question: "Chiến thắng Ngọc Hồi - Đống Đa diễn ra năm nào?"
+    correctAnswer: "1789"
+    wrongAnswer: "1802"
+  - id: history-023
+    question: "Ai chỉ huy chiến thắng Rạch Gầm - Xoài Mút?"
+    correctAnswer: "Nguyễn Huệ"
+    wrongAnswer: "Lý Thường Kiệt"
+  - id: history-024
+    question: "Trận Rạch Gầm - Xoài Mút chống quân nào?"
+    correctAnswer: "Quân Xiêm"
+    wrongAnswer: "Quân Nguyên"
+  - id: history-025
+    question: "Vương triều Tây Sơn bắt nguồn từ vùng nào?"
+    correctAnswer: "Bình Định"
+    wrongAnswer: "Thanh Hóa"
+  - id: history-026
+    question: "Nhà Lý tồn tại trước hay sau nhà Trần?"
+    correctAnswer: "Trước"
+    wrongAnswer: "Sau"
+  - id: history-027
+    question: "Nhà Hồ được thành lập năm nào?"
+    correctAnswer: "1400"
+    wrongAnswer: "1428"
+  - id: history-028
+    question: "Người sáng lập nhà Hồ là ai?"
+    correctAnswer: "Hồ Quý Ly"
+    wrongAnswer: "Hồ Nguyên Trừng"
+  - id: history-029
+    question: "Thành nhà Hồ nằm ở tỉnh nào?"
+    correctAnswer: "Thanh Hóa"
+    wrongAnswer: "Nghệ An"
+  - id: history-030
+    question: "Vạn Xuân là quốc hiệu do ai đặt?"
+    correctAnswer: "Lý Bí"
+    wrongAnswer: "Đinh Bộ Lĩnh"
+  - id: history-031
+    question: "Lý Bí lên ngôi với đế hiệu nào?"
+    correctAnswer: "Lý Nam Đế"
+    wrongAnswer: "Lý Thái Tổ"
+  - id: history-032
+    question: "Triệu Quang Phục còn được gọi là gì?"
+    correctAnswer: "Triệu Việt Vương"
+    wrongAnswer: "Bố Cái Đại Vương"
+  - id: history-033
+    question: "Ai được gọi là Bố Cái Đại Vương?"
+    correctAnswer: "Phùng Hưng"
+    wrongAnswer: "Mai Thúc Loan"
+  - id: history-034
+    question: "Mai Thúc Loan còn được gọi là gì?"
+    correctAnswer: "Mai Hắc Đế"
+    wrongAnswer: "Đinh Tiên Hoàng"
+  - id: history-035
+    question: "Ai chỉ huy kháng chiến chống Tống năm 981?"
+    correctAnswer: "Lê Hoàn"
+    wrongAnswer: "Ngô Quyền"
+  - id: history-036
+    question: "Lê Hoàn là vị vua của triều đại nào?"
+    correctAnswer: "Tiền Lê"
+    wrongAnswer: "Hậu Lê"
+  - id: history-037
+    question: "Ai chỉ huy phòng tuyến sông Như Nguyệt năm 1077?"
+    correctAnswer: "Lý Thường Kiệt"
+    wrongAnswer: "Trần Quang Khải"
+  - id: history-038
+    question: "Phòng tuyến Như Nguyệt chống quân xâm lược nào?"
+    correctAnswer: "Quân Tống"
+    wrongAnswer: "Quân Minh"
+  - id: history-039
+    question: "Hội nghị Diên Hồng diễn ra dưới triều nào?"
+    correctAnswer: "Nhà Trần"
+    wrongAnswer: "Nhà Nguyễn"
+  - id: history-040
+    question: "Nhà Trần ba lần kháng chiến chống quân nào?"
+    correctAnswer: "Mông - Nguyên"
+    wrongAnswer: "Minh"
+  - id: history-041
+    question: "Trần Hưng Đạo có tên thật là gì?"
+    correctAnswer: "Trần Quốc Tuấn"
+    wrongAnswer: "Trần Quốc Toản"
+  - id: history-042
+    question: "Ai nổi tiếng với chuyện bóp nát quả cam?"
+    correctAnswer: "Trần Quốc Toản"
+    wrongAnswer: "Trần Nhật Duật"
+  - id: history-043
+    question: "Ai đánh thắng quân Nguyên ở Hàm Tử năm 1285?"
+    correctAnswer: "Trần Nhật Duật"
+    wrongAnswer: "Nguyễn Tri Phương"
+  - id: history-044
+    question: "Ai chỉ huy chiến thắng Chương Dương năm 1285?"
+    correctAnswer: "Trần Quang Khải"
+    wrongAnswer: "Lê Văn Duyệt"
+  - id: history-045
+    question: "Chiến thuật rút dân, cất lương của nhà Trần gọi là gì?"
+    correctAnswer: "Vườn không nhà trống"
+    wrongAnswer: "Đánh nhanh thắng nhanh"
+  - id: history-046
+    question: "Ai là tác giả Hịch tướng sĩ?"
+    correctAnswer: "Trần Quốc Tuấn"
+    wrongAnswer: "Lý Công Uẩn"
+  - id: history-047
+    question: "Ai là tác giả Chiếu dời đô?"
+    correctAnswer: "Lý Công Uẩn"
+    wrongAnswer: "Nguyễn Trãi"
+  - id: history-048
+    question: "Bình Ngô đại cáo do ai viết?"
+    correctAnswer: "Nguyễn Trãi"
+    wrongAnswer: "Nguyễn Du"
+  - id: history-049
+    question: "Khởi nghĩa Lam Sơn chống ách đô hộ của nhà nào?"
+    correctAnswer: "Nhà Minh"
+    wrongAnswer: "Nhà Tống"
+  - id: history-050
+    question: "Lê Lợi lên ngôi năm nào?"
+    correctAnswer: "1428"
+    wrongAnswer: "1418"
+  - id: history-051
+    question: "Lê Lợi lấy niên hiệu đầu tiên là gì?"
+    correctAnswer: "Thuận Thiên"
+    wrongAnswer: "Hồng Đức"
+  - id: history-052
+    question: "Niên hiệu Hồng Đức gắn với vua nào?"
+    correctAnswer: "Lê Thánh Tông"
+    wrongAnswer: "Lê Thái Tổ"
+  - id: history-053
+    question: "Bộ luật Hồng Đức còn được gọi là gì?"
+    correctAnswer: "Quốc triều hình luật"
+    wrongAnswer: "Hoàng Việt luật lệ"
+  - id: history-054
+    question: "Bộ luật Gia Long còn được gọi là gì?"
+    correctAnswer: "Hoàng Việt luật lệ"
+    wrongAnswer: "Quốc triều hình luật"
+  - id: history-055
+    question: "Quốc Tử Giám tại Thăng Long được lập dưới triều nào?"
+    correctAnswer: "Nhà Lý"
+    wrongAnswer: "Nhà Hồ"
+  - id: history-056
+    question: "Văn Miếu tại Thăng Long được xây năm nào?"
+    correctAnswer: "1070"
+    wrongAnswer: "1010"
+  - id: history-057
+    question: "Ai được thờ chính tại Văn Miếu?"
+    correctAnswer: "Khổng Tử"
+    wrongAnswer: "Tần Thủy Hoàng"
+  - id: history-058
+    question: "Người thầy nổi tiếng dâng Thất trảm sớ là ai?"
+    correctAnswer: "Chu Văn An"
+    wrongAnswer: "Nguyễn Bỉnh Khiêm"
+  - id: history-059
+    question: "Ai được gọi là Trạng Trình?"
+    correctAnswer: "Nguyễn Bỉnh Khiêm"
+    wrongAnswer: "Mạc Đĩnh Chi"
+  - id: history-060
+    question: "Ai là tác giả Đại Việt sử ký toàn thư ở thế kỷ XV?"
+    correctAnswer: "Ngô Sĩ Liên"
+    wrongAnswer: "Lê Hữu Trác"
+  - id: history-061
+    question: "Hải Thượng Lãn Ông là danh xưng của ai?"
+    correctAnswer: "Lê Hữu Trác"
+    wrongAnswer: "Tuệ Tĩnh"
+  - id: history-062
+    question: "Làng Đông Sơn gắn với hiện vật tiêu biểu nào?"
+    correctAnswer: "Trống đồng"
+    wrongAnswer: "Đầu máy hơi nước"
+  - id: history-063
+    question: "Văn hóa Sa Huỳnh nổi bật với hình thức mộ nào?"
+    correctAnswer: "Mộ chum"
+    wrongAnswer: "Kim tự tháp"
+  - id: history-064
+    question: "Cổ Loa gắn với nhà nước nào?"
+    correctAnswer: "Âu Lạc"
+    wrongAnswer: "Vạn Xuân"
+  - id: history-065
+    question: "An Dương Vương gắn với kinh đô nào?"
+    correctAnswer: "Cổ Loa"
+    wrongAnswer: "Phú Xuân"
+  - id: history-066
+    question: "Các vua Hùng gắn với nhà nước nào?"
+    correctAnswer: "Văn Lang"
+    wrongAnswer: "Đại Việt"
+  - id: history-067
+    question: "Theo truyền thống, kinh đô Văn Lang ở đâu?"
+    correctAnswer: "Phong Châu"
+    wrongAnswer: "Hoa Lư"
+  - id: history-068
+    question: "Giỗ Tổ Hùng Vương vào ngày âm lịch nào?"
+    correctAnswer: "10 tháng 3"
+    wrongAnswer: "15 tháng 8"
+  - id: history-069
+    question: "Năm 1858, Pháp nổ súng xâm lược Việt Nam ở đâu?"
+    correctAnswer: "Đà Nẵng"
+    wrongAnswer: "Hà Nội"
+  - id: history-070
+    question: "Phong trào Cần Vương bắt đầu năm nào?"
+    correctAnswer: "1885"
+    wrongAnswer: "1930"
+  - id: history-071
+    question: "Chiếu Cần Vương gắn với vua nào?"
+    correctAnswer: "Hàm Nghi"
+    wrongAnswer: "Bảo Đại"
+  - id: history-072
+    question: "Ai lãnh đạo khởi nghĩa Yên Thế?"
+    correctAnswer: "Hoàng Hoa Thám"
+    wrongAnswer: "Phan Đình Phùng"
+  - id: history-073
+    question: "Ai là lãnh tụ chính của khởi nghĩa Hương Khê?"
+    correctAnswer: "Phan Đình Phùng"
+    wrongAnswer: "Nguyễn Thái Học"
+  - id: history-074
+    question: "Phong trào Đông Du do ai khởi xướng?"
+    correctAnswer: "Phan Bội Châu"
+    wrongAnswer: "Phan Châu Trinh"
+  - id: history-075
+    question: "Phong trào Đông Du hướng thanh niên sang nước nào?"
+    correctAnswer: "Nhật Bản"
+    wrongAnswer: "Ấn Độ"
+  - id: history-076
+    question: "Phan Châu Trinh chủ trương nâng cao điều gì?"
+    correctAnswer: "Dân trí"
+    wrongAnswer: "Sưu thuế"
+  - id: history-077
+    question: "Đông Kinh Nghĩa Thục hoạt động tiêu biểu năm nào?"
+    correctAnswer: "1907"
+    wrongAnswer: "1945"
+  - id: history-078
+    question: "Nguyễn Tất Thành ra đi tìm đường cứu nước năm nào?"
+    correctAnswer: "1911"
+    wrongAnswer: "1930"
+  - id: history-079
+    question: "Bến Nhà Rồng gắn với sự kiện nào?"
+    correctAnswer: "Bác Hồ ra đi tìm đường cứu nước"
+    wrongAnswer: "Lễ đăng quang của Gia Long"
+  - id: history-080
+    question: "Nguyễn Ái Quốc tham dự Đại hội Tours năm nào?"
+    correctAnswer: "1920"
+    wrongAnswer: "1911"
+  - id: history-081
+    question: "Đảng Cộng sản Việt Nam được thành lập năm nào?"
+    correctAnswer: "1930"
+    wrongAnswer: "1945"
+  - id: history-082
+    question: "Ngày thành lập Đảng Cộng sản Việt Nam là ngày nào?"
+    correctAnswer: "3/2"
+    wrongAnswer: "2/9"
+  - id: history-083
+    question: "Phong trào Xô viết Nghệ - Tĩnh diễn ra chủ yếu năm nào?"
+    correctAnswer: "1930-1931"
+    wrongAnswer: "1945-1946"
+  - id: history-084
+    question: "Mặt trận Việt Minh được thành lập năm nào?"
+    correctAnswer: "1941"
+    wrongAnswer: "1954"
+  - id: history-085
+    question: "Hồ Chí Minh về nước năm 1941 tại vùng nào?"
+    correctAnswer: "Pác Bó"
+    wrongAnswer: "Bến Nhà Rồng"
+  - id: history-086
+    question: "Pác Bó nằm ở tỉnh nào?"
+    correctAnswer: "Cao Bằng"
+    wrongAnswer: "Quảng Trị"
+  - id: history-087
+    question: "Đội Việt Nam Tuyên truyền Giải phóng quân ra đời năm nào?"
+    correctAnswer: "1944"
+    wrongAnswer: "1930"
+  - id: history-088
+    question: "Ngày thành lập Quân đội nhân dân Việt Nam là ngày nào?"
+    correctAnswer: "22/12"
+    wrongAnswer: "19/8"
+  - id: history-089
+    question: "Cách mạng tháng Tám thành công năm nào?"
+    correctAnswer: "1945"
+    wrongAnswer: "1954"
+  - id: history-090
+    question: "Ngày Quốc khánh Việt Nam là ngày nào?"
+    correctAnswer: "2/9"
+    wrongAnswer: "30/4"
+  - id: history-091
+    question: "Tuyên ngôn Độc lập năm 1945 được đọc ở đâu?"
+    correctAnswer: "Quảng trường Ba Đình"
+    wrongAnswer: "Quảng trường Đông Kinh Nghĩa Thục"
+  - id: history-092
+    question: "Nước Việt Nam Dân chủ Cộng hòa ra đời năm nào?"
+    correctAnswer: "1945"
+    wrongAnswer: "1976"
+  - id: history-093
+    question: "Tổng tuyển cử đầu tiên của Việt Nam diễn ra năm nào?"
+    correctAnswer: "1946"
+    wrongAnswer: "1954"
+  - id: history-094
+    question: "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được thông qua năm nào?"
+    correctAnswer: "1946"
+    wrongAnswer: "1959"
+  - id: history-095
+    question: "Lời kêu gọi toàn quốc kháng chiến được ban bố năm nào?"
+    correctAnswer: "1946"
+    wrongAnswer: "1945"
+  - id: history-096
+    question: "Chiến dịch Việt Bắc Thu - Đông diễn ra năm nào?"
+    correctAnswer: "1947"
+    wrongAnswer: "1950"
+  - id: history-097
+    question: "Chiến dịch Biên giới Thu - Đông diễn ra năm nào?"
+    correctAnswer: "1950"
+    wrongAnswer: "1954"
+  - id: history-098
+    question: "Tổng tư lệnh trong chiến dịch Điện Biên Phủ là ai?"
+    correctAnswer: "Võ Nguyên Giáp"
+    wrongAnswer: "Hoàng Hoa Thám"
+  - id: history-099
+    question: "Chiến thắng Điện Biên Phủ kết thúc ngày nào?"
+    correctAnswer: "7/5/1954"
+    wrongAnswer: "30/4/1975"
+  - id: history-100
+    question: "Hiệp định Genève về Đông Dương được ký năm nào?"
+    correctAnswer: "1954"
+    wrongAnswer: "1973"
+  - id: history-101
+    question: "Sông Bến Hải gắn với vĩ tuyến nào?"
+    correctAnswer: "Vĩ tuyến 17"
+    wrongAnswer: "Vĩ tuyến 38"
+  - id: history-102
+    question: "Đường Trường Sơn còn được gọi là gì?"
+    correctAnswer: "Đường Hồ Chí Minh"
+    wrongAnswer: "Đường thiên lý Bắc Nam"
+  - id: history-103
+    question: "Phong trào Đồng khởi ở Bến Tre diễn ra năm nào?"
+    correctAnswer: "1960"
+    wrongAnswer: "1954"
+  - id: history-104
+    question: "Chiến thắng Ấp Bắc diễn ra năm nào?"
+    correctAnswer: "1963"
+    wrongAnswer: "1968"
+  - id: history-105
+    question: "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân diễn ra năm nào?"
+    correctAnswer: "1968"
+    wrongAnswer: "1972"
+  - id: history-106
+    question: "Chiến dịch Điện Biên Phủ trên không diễn ra năm nào?"
+    correctAnswer: "1972"
+    wrongAnswer: "1954"
+  - id: history-107
+    question: "Hiệp định Paris về Việt Nam được ký năm nào?"
+    correctAnswer: "1973"
+    wrongAnswer: "1954"
+  - id: history-108
+    question: "Chiến dịch cuối cùng giải phóng Sài Gòn mang tên gì?"
+    correctAnswer: "Chiến dịch Hồ Chí Minh"
+    wrongAnswer: "Chiến dịch Biên giới"
+  - id: history-109
+    question: "Ngày giải phóng miền Nam là ngày nào?"
+    correctAnswer: "30/4/1975"
+    wrongAnswer: "2/9/1945"
+  - id: history-110
+    question: "Quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam được thông qua năm nào?"
+    correctAnswer: "1976"
+    wrongAnswer: "1945"
+  - id: history-111
+    question: "Đại hội khởi xướng công cuộc Đổi mới năm 1986 là Đại hội nào?"
+    correctAnswer: "Đại hội VI"
+    wrongAnswer: "Đại hội III"
+  - id: history-112
+    question: "Việt Nam gia nhập ASEAN năm nào?"
+    correctAnswer: "1995"
+    wrongAnswer: "2007"
+  - id: history-113
+    question: "Việt Nam gia nhập Liên Hợp Quốc năm nào?"
+    correctAnswer: "1977"
+    wrongAnswer: "1995"
+  - id: history-114
+    question: "Việt Nam gia nhập WTO năm nào?"
+    correctAnswer: "2007"
+    wrongAnswer: "1977"
+  - id: history-115
+    question: "Địa đạo Củ Chi nằm ở khu vực nào?"
+    correctAnswer: "Thành phố Hồ Chí Minh"
+    wrongAnswer: "Huế"
+  - id: history-116
+    question: "Nhà tù Côn Đảo nằm trên đất liền hay hải đảo?"
+    correctAnswer: "Hải đảo"
+    wrongAnswer: "Đất liền"
+  - id: history-117
+    question: "Cầu Hiền Lương bắc qua sông nào?"
+    correctAnswer: "Sông Bến Hải"
+    wrongAnswer: "Sông Hương"
+  - id: history-118
+    question: "Ngã ba Đồng Lộc nằm ở tỉnh nào?"
+    correctAnswer: "Hà Tĩnh"
+    wrongAnswer: "Quảng Nam"
+  - id: history-119
+    question: "Trận Chi Lăng năm 1427 thuộc cuộc khởi nghĩa nào?"
+    correctAnswer: "Lam Sơn"
+    wrongAnswer: "Yên Thế"
+  - id: history-120
+    question: "Liễu Thăng bị tiêu diệt trong chiến thắng nào năm 1427?"
+    correctAnswer: "Chi Lăng"
+    wrongAnswer: "Bạch Đằng"
+  - id: history-121
+    question: "Chiến thắng Tốt Động - Chúc Động diễn ra năm nào?"
+    correctAnswer: "1426"
+    wrongAnswer: "1288"
+  - id: history-122
+    question: "Ai là người sáng lập nhà Mạc?"
+    correctAnswer: "Mạc Đăng Dung"
+    wrongAnswer: "Mạc Đĩnh Chi"
+  - id: history-123
+    question: "Thời kỳ Trịnh - Nguyễn phân tranh chủ yếu thuộc thế kỷ nào?"
+    correctAnswer: "XVII-XVIII"
+    wrongAnswer: "X-XI"
+  - id: history-124
+    question: "Phố cổ Hội An từng nổi tiếng với vai trò nào?"
+    correctAnswer: "Thương cảng"
+    wrongAnswer: "Kinh đô nhà Trần"
+  - id: history-125
+    question: "Thánh địa Mỹ Sơn gắn với nền văn hóa nào?"
+    correctAnswer: "Chăm Pa"
+    wrongAnswer: "Đông Sơn"
+  - id: history-126
+    question: "Chữ Quốc ngữ dựa chủ yếu trên hệ chữ nào?"
+    correctAnswer: "Chữ cái Latin"
+    wrongAnswer: "Chữ tượng hình Ai Cập"
+  - id: history-127
+    question: "Thời đại đồ đồng đến trước hay sau đồ đá mới?"
+    correctAnswer: "Sau"
+    wrongAnswer: "Trước"
+  - id: history-128
+    question: "Kim tự tháp Giza thuộc nền văn minh nào?"
+    correctAnswer: "Ai Cập cổ đại"
+    wrongAnswer: "La Mã cổ đại"
+  - id: history-129
+    question: "Sông nào gắn với nền văn minh Ai Cập cổ đại?"
+    correctAnswer: "Sông Nile"
+    wrongAnswer: "Sông Amazon"
+  - id: history-130
+    question: "Vườn treo Babylon gắn với khu vực văn minh nào?"
+    correctAnswer: "Lưỡng Hà"
+    wrongAnswer: "Trung Mỹ"
+  - id: history-131
+    question: "Hai con sông lớn của Lưỡng Hà là gì?"
+    correctAnswer: "Tigris và Euphrates"
+    wrongAnswer: "Nile và Congo"
+  - id: history-132
+    question: "Đấu trường Colosseum nằm ở thành phố nào?"
+    correctAnswer: "Rome"
+    wrongAnswer: "Athens"
+  - id: history-133
+    question: "Thế vận hội cổ đại bắt nguồn từ đâu?"
+    correctAnswer: "Hy Lạp"
+    wrongAnswer: "Ai Cập"
+  - id: history-134
+    question: "Vạn Lý Trường Thành nằm ở nước nào?"
+    correctAnswer: "Trung Quốc"
+    wrongAnswer: "Nhật Bản"
+  - id: history-135
+    question: "Tần Thủy Hoàng thống nhất Trung Quốc năm nào trước Công nguyên?"
+    correctAnswer: "221"
+    wrongAnswer: "111"
+  - id: history-136
+    question: "Con đường Tơ lụa cổ đại nối chủ yếu khu vực nào?"
+    correctAnswer: "Đông Á và phương Tây"
+    wrongAnswer: "Nam Cực và Bắc Cực"
+  - id: history-137
+    question: "Ai là người sáng lập Phật giáo?"
+    correctAnswer: "Siddhartha Gautama"
+    wrongAnswer: "Khổng Tử"
+  - id: history-138
+    question: "Khổng Tử gắn với học thuyết nào?"
+    correctAnswer: "Nho giáo"
+    wrongAnswer: "Thuyết tiến hóa"
+  - id: history-139
+    question: "Giấy được phát minh từ nền văn minh nào?"
+    correctAnswer: "Trung Hoa"
+    wrongAnswer: "Inca"
+  - id: history-140
+    question: "Chữ số 0 phát triển quan trọng trong toán học cổ đại nước nào?"
+    correctAnswer: "Ấn Độ"
+    wrongAnswer: "Na Uy"
+  - id: history-141
+    question: "Đế chế Inca phát triển ở châu lục nào?"
+    correctAnswer: "Nam Mỹ"
+    wrongAnswer: "Châu Âu"
+  - id: history-142
+    question: "Nền văn minh Maya phát triển chủ yếu ở vùng nào?"
+    correctAnswer: "Trung Mỹ"
+    wrongAnswer: "Bắc Âu"
+  - id: history-143
+    question: "Ai tới châu Mỹ năm 1492 trong chuyến đi được Tây Ban Nha tài trợ?"
+    correctAnswer: "Christopher Columbus"
+    wrongAnswer: "James Cook"
+  - id: history-144
+    question: "Vasco da Gama mở tuyến biển từ châu Âu đến đâu?"
+    correctAnswer: "Ấn Độ"
+    wrongAnswer: "Canada"
+  - id: history-145
+    question: "Chuyến đi của đoàn Magellan nổi tiếng vì thành tựu nào?"
+    correctAnswer: "Vòng quanh thế giới"
+    wrongAnswer: "Đặt chân lên Mặt Trăng"
+  - id: history-146
+    question: "Phong trào Phục hưng khởi đầu chủ yếu ở nước nào?"
+    correctAnswer: "Ý"
+    wrongAnswer: "Thụy Điển"
+  - id: history-147
+    question: "Leonardo da Vinci sống trong thời kỳ nào?"
+    correctAnswer: "Phục hưng"
+    wrongAnswer: "Đồ đá cũ"
+  - id: history-148
+    question: "Ai khởi xướng cuộc Cải cách tôn giáo ở Đức năm 1517?"
+    correctAnswer: "Martin Luther"
+    wrongAnswer: "Napoleon"
+  - id: history-149
+    question: "Cách mạng công nghiệp đầu tiên khởi đầu ở nước nào?"
+    correctAnswer: "Anh"
+    wrongAnswer: "Nga"
+  - id: history-150
+    question: "Máy hơi nước được James Watt cải tiến dùng nguồn nhiệt để làm gì?"
+    correctAnswer: "Tạo chuyển động cơ học"
+    wrongAnswer: "Tạo sóng vô tuyến"
+  - id: history-151
+    question: "Tuyên ngôn Độc lập Hoa Kỳ được thông qua năm nào?"
+    correctAnswer: "1776"
+    wrongAnswer: "1789"
+  - id: history-152
+    question: "Ngày Quốc khánh Hoa Kỳ là ngày nào?"
+    correctAnswer: "4/7"
+    wrongAnswer: "14/7"
+  - id: history-153
+    question: "Tổng thống đầu tiên của Hoa Kỳ là ai?"
+    correctAnswer: "George Washington"
+    wrongAnswer: "Abraham Lincoln"
+  - id: history-154
+    question: "Cách mạng Pháp bùng nổ năm nào?"
+    correctAnswer: "1789"
+    wrongAnswer: "1917"
+  - id: history-155
+    question: "Sự kiện phá ngục Bastille diễn ra ngày nào?"
+    correctAnswer: "14/7/1789"
+    wrongAnswer: "4/7/1776"
+  - id: history-156
+    question: "Napoleon Bonaparte là nhân vật lịch sử nước nào?"
+    correctAnswer: "Pháp"
+    wrongAnswer: "Tây Ban Nha"
+  - id: history-157
+    question: "Napoleon thất bại ở Waterloo năm nào?"
+    correctAnswer: "1815"
+    wrongAnswer: "1914"
+  - id: history-158
+    question: "Cuộc Duy tân Minh Trị bắt đầu năm nào?"
+    correctAnswer: "1868"
+    wrongAnswer: "1945"
+  - id: history-159
+    question: "Cuộc Duy tân Minh Trị diễn ra ở nước nào?"
+    correctAnswer: "Nhật Bản"
+    wrongAnswer: "Trung Quốc"
+  - id: history-160
+    question: "Nội chiến Hoa Kỳ diễn ra trong khoảng nào?"
+    correctAnswer: "1861-1865"
+    wrongAnswer: "1914-1918"
+  - id: history-161
+    question: "Ai là tổng thống Hoa Kỳ trong phần lớn cuộc Nội chiến 1861-1865?"
+    correctAnswer: "Abraham Lincoln"
+    wrongAnswer: "George Washington"
+  - id: history-162
+    question: "Chiến tranh thế giới thứ nhất bắt đầu năm nào?"
+    correctAnswer: "1914"
+    wrongAnswer: "1939"
+  - id: history-163
+    question: "Chiến tranh thế giới thứ nhất kết thúc năm nào?"
+    correctAnswer: "1918"
+    wrongAnswer: "1945"
+  - id: history-164
+    question: "Chiến tranh thế giới thứ hai bắt đầu năm nào?"
+    correctAnswer: "1939"
+    wrongAnswer: "1914"
+  - id: history-165
+    question: "Chiến tranh thế giới thứ hai kết thúc năm nào?"
+    correctAnswer: "1945"
+    wrongAnswer: "1918"
+  - id: history-166
+    question: "Cách mạng Tháng Mười Nga diễn ra năm nào?"
+    correctAnswer: "1917"
+    wrongAnswer: "1905"
+  - id: history-167
+    question: "Ai là lãnh tụ Cách mạng Tháng Mười Nga?"
+    correctAnswer: "Vladimir Lenin"
+    wrongAnswer: "Peter Đại đế"
+  - id: history-168
+    question: "Liên Xô được thành lập năm nào?"
+    correctAnswer: "1922"
+    wrongAnswer: "1917"
+  - id: history-169
+    question: "Liên Hợp Quốc được thành lập năm nào?"
+    correctAnswer: "1945"
+    wrongAnswer: "1919"
+  - id: history-170
+    question: "Tổ chức tiền thân của Liên Hợp Quốc là gì?"
+    correctAnswer: "Hội Quốc Liên"
+    wrongAnswer: "ASEAN"
+  - id: history-171
+    question: "Trụ sở chính Liên Hợp Quốc đặt tại thành phố nào?"
+    correctAnswer: "New York"
+    wrongAnswer: "Geneva"
+  - id: history-172
+    question: "UNESCO là tổ chức chuyên môn thuộc hệ thống nào?"
+    correctAnswer: "Liên Hợp Quốc"
+    wrongAnswer: "NATO"
+  - id: history-173
+    question: "Ai lãnh đạo phong trào bất bạo động giành độc lập ở Ấn Độ?"
+    correctAnswer: "Mahatma Gandhi"
+    wrongAnswer: "Nelson Mandela"
+  - id: history-174
+    question: "Ấn Độ giành độc lập khỏi Anh năm nào?"
+    correctAnswer: "1947"
+    wrongAnswer: "1957"
+  - id: history-175
+    question: "Nước Cộng hòa Nhân dân Trung Hoa được thành lập năm nào?"
+    correctAnswer: "1949"
+    wrongAnswer: "1911"
+  - id: history-176
+    question: "Cách mạng Tân Hợi ở Trung Quốc diễn ra năm nào?"
+    correctAnswer: "1911"
+    wrongAnswer: "1949"
+  - id: history-177
+    question: "Nelson Mandela gắn với cuộc đấu tranh chống chế độ nào?"
+    correctAnswer: "Apartheid"
+    wrongAnswer: "Phong kiến Nhật Bản"
+  - id: history-178
+    question: "Nelson Mandela trở thành tổng thống Nam Phi năm nào?"
+    correctAnswer: "1994"
+    wrongAnswer: "1964"
+  - id: history-179
+    question: "Bức tường Berlin sụp đổ năm nào?"
+    correctAnswer: "1989"
+    wrongAnswer: "1961"
+  - id: history-180
+    question: "Nước Đức thống nhất trở lại năm nào?"
+    correctAnswer: "1990"
+    wrongAnswer: "1945"
+  - id: history-181
+    question: "Chiến tranh Lạnh chủ yếu là đối đầu giữa hai cường quốc nào?"
+    correctAnswer: "Hoa Kỳ và Liên Xô"
+    wrongAnswer: "Pháp và Tây Ban Nha"
+  - id: history-182
+    question: "NATO được thành lập năm nào?"
+    correctAnswer: "1949"
+    wrongAnswer: "1991"
+  - id: history-183
+    question: "ASEAN được thành lập năm nào?"
+    correctAnswer: "1967"
+    wrongAnswer: "1945"
+  - id: history-184
+    question: "Tuyên bố thành lập ASEAN được ký tại thành phố nào?"
+    correctAnswer: "Bangkok"
+    wrongAnswer: "Hà Nội"
+  - id: history-185
+    question: "Quốc gia Đông Nam Á tuyên bố độc lập ngày 17/8/1945 là nước nào?"
+    correctAnswer: "Indonesia"
+    wrongAnswer: "Malaysia"
+  - id: history-186
+    question: "Singapore tách khỏi Malaysia năm nào?"
+    correctAnswer: "1965"
+    wrongAnswer: "1945"
+  - id: history-187
+    question: "Malaysia giành độc lập dưới tên Liên bang Malaya năm nào?"
+    correctAnswer: "1957"
+    wrongAnswer: "1967"
+  - id: history-188
+    question: "Angkor Wat thuộc di sản lịch sử nước nào?"
+    correctAnswer: "Campuchia"
+    wrongAnswer: "Lào"
+  - id: history-189
+    question: "Borobudur là công trình nổi tiếng ở nước nào?"
+    correctAnswer: "Indonesia"
+    wrongAnswer: "Thái Lan"
+  - id: history-190
+    question: "Taj Mahal nằm ở nước nào?"
+    correctAnswer: "Ấn Độ"
+    wrongAnswer: "Iran"
+  - id: history-191
+    question: "Thành cổ Machu Picchu thuộc nền văn minh nào?"
+    correctAnswer: "Inca"
+    wrongAnswer: "La Mã"
+  - id: history-192
+    question: "Ai là người đầu tiên bay vào vũ trụ?"
+    correctAnswer: "Yuri Gagarin"
+    wrongAnswer: "Neil Armstrong"
+  - id: history-193
+    question: "Yuri Gagarin bay vào vũ trụ năm nào?"
+    correctAnswer: "1961"
+    wrongAnswer: "1969"
+  - id: history-194
+    question: "Con người lần đầu đặt chân lên Mặt Trăng năm nào?"
+    correctAnswer: "1969"
+    wrongAnswer: "1957"
+  - id: history-195
+    question: "Người đầu tiên bước trên Mặt Trăng là ai?"
+    correctAnswer: "Neil Armstrong"
+    wrongAnswer: "Yuri Gagarin"
+  - id: history-196
+    question: "Vệ tinh nhân tạo đầu tiên của loài người tên gì?"
+    correctAnswer: "Sputnik 1"
+    wrongAnswer: "Apollo 11"
+  - id: history-197
+    question: "Sputnik 1 được phóng năm nào?"
+    correctAnswer: "1957"
+    wrongAnswer: "1969"
+  - id: history-198
+    question: "Hai anh em Wright nổi tiếng trong lĩnh vực nào?"
+    correctAnswer: "Hàng không"
+    wrongAnswer: "Khảo cổ"
+  - id: history-199
+    question: "Alexander Graham Bell gắn với phát minh nào?"
+    correctAnswer: "Điện thoại"
+    wrongAnswer: "Kính thiên văn"
+  - id: history-200
+    question: "Johannes Gutenberg nổi tiếng với kỹ thuật nào ở châu Âu?"
+    correctAnswer: "In chữ rời"
+    wrongAnswer: "Chế tạo máy bay"

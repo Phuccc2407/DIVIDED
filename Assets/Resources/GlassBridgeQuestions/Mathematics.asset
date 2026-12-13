@@ -1,0 +1,819 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fdd866ef8d0558aa259678970231f86, type: 3}
+  m_Name: Mathematics
+  m_EditorClassIdentifier: Assembly-CSharp::GlassBridgeQuestionSet
+  subjectId: mathematics
+  title: "Toán học"
+  description: "Tính nhẩm 1–2 bước, phần trăm đơn giản, hình học và quy luật số"
+  referenceUrls: []
+  questions:
+  - id: mathematics-001
+    question: "Tính 13 + 3 x 4."
+    correctAnswer: "25"
+    wrongAnswer: "64"
+  - id: mathematics-002
+    question: "Tính 14 + 4 x 5."
+    correctAnswer: "34"
+    wrongAnswer: "90"
+  - id: mathematics-003
+    question: "Tính 15 + 5 x 6."
+    correctAnswer: "45"
+    wrongAnswer: "120"
+  - id: mathematics-004
+    question: "Tính 16 + 6 x 3."
+    correctAnswer: "34"
+    wrongAnswer: "66"
+  - id: mathematics-005
+    question: "Tính 17 + 2 x 4."
+    correctAnswer: "25"
+    wrongAnswer: "76"
+  - id: mathematics-006
+    question: "Tính 18 + 3 x 5."
+    correctAnswer: "33"
+    wrongAnswer: "105"
+  - id: mathematics-007
+    question: "Tính 19 + 4 x 6."
+    correctAnswer: "43"
+    wrongAnswer: "138"
+  - id: mathematics-008
+    question: "Tính 20 + 5 x 3."
+    correctAnswer: "35"
+    wrongAnswer: "75"
+  - id: mathematics-009
+    question: "Tính 21 + 6 x 4."
+    correctAnswer: "45"
+    wrongAnswer: "108"
+  - id: mathematics-010
+    question: "Tính 22 + 2 x 5."
+    correctAnswer: "32"
+    wrongAnswer: "120"
+  - id: mathematics-011
+    question: "Tính 23 + 3 x 6."
+    correctAnswer: "41"
+    wrongAnswer: "156"
+  - id: mathematics-012
+    question: "Tính 24 + 4 x 3."
+    correctAnswer: "36"
+    wrongAnswer: "84"
+  - id: mathematics-013
+    question: "Tính 25 + 5 x 4."
+    correctAnswer: "45"
+    wrongAnswer: "120"
+  - id: mathematics-014
+    question: "Tính 26 + 6 x 5."
+    correctAnswer: "56"
+    wrongAnswer: "160"
+  - id: mathematics-015
+    question: "Tính 27 + 2 x 6."
+    correctAnswer: "39"
+    wrongAnswer: "174"
+  - id: mathematics-016
+    question: "Tính 28 + 3 x 3."
+    correctAnswer: "37"
+    wrongAnswer: "93"
+  - id: mathematics-017
+    question: "Tính 29 + 4 x 4."
+    correctAnswer: "45"
+    wrongAnswer: "132"
+  - id: mathematics-018
+    question: "Tính 30 + 5 x 5."
+    correctAnswer: "55"
+    wrongAnswer: "175"
+  - id: mathematics-019
+    question: "Tính 31 + 6 x 6."
+    correctAnswer: "67"
+    wrongAnswer: "222"
+  - id: mathematics-020
+    question: "Tính 32 + 2 x 3."
+    correctAnswer: "38"
+    wrongAnswer: "102"
+  - id: mathematics-021
+    question: "1/3 của 21 bằng bao nhiêu?"
+    correctAnswer: "7"
+    wrongAnswer: "9"
+  - id: mathematics-022
+    question: "1/4 của 32 bằng bao nhiêu?"
+    correctAnswer: "8"
+    wrongAnswer: "10"
+  - id: mathematics-023
+    question: "1/5 của 45 bằng bao nhiêu?"
+    correctAnswer: "9"
+    wrongAnswer: "11"
+  - id: mathematics-024
+    question: "1/2 của 20 bằng bao nhiêu?"
+    correctAnswer: "10"
+    wrongAnswer: "12"
+  - id: mathematics-025
+    question: "1/3 của 33 bằng bao nhiêu?"
+    correctAnswer: "11"
+    wrongAnswer: "13"
+  - id: mathematics-026
+    question: "1/4 của 48 bằng bao nhiêu?"
+    correctAnswer: "12"
+    wrongAnswer: "14"
+  - id: mathematics-027
+    question: "1/5 của 65 bằng bao nhiêu?"
+    correctAnswer: "13"
+    wrongAnswer: "15"
+  - id: mathematics-028
+    question: "1/2 của 28 bằng bao nhiêu?"
+    correctAnswer: "14"
+    wrongAnswer: "16"
+  - id: mathematics-029
+    question: "1/3 của 45 bằng bao nhiêu?"
+    correctAnswer: "15"
+    wrongAnswer: "17"
+  - id: mathematics-030
+    question: "1/4 của 64 bằng bao nhiêu?"
+    correctAnswer: "16"
+    wrongAnswer: "18"
+  - id: mathematics-031
+    question: "1/5 của 85 bằng bao nhiêu?"
+    correctAnswer: "17"
+    wrongAnswer: "19"
+  - id: mathematics-032
+    question: "1/2 của 36 bằng bao nhiêu?"
+    correctAnswer: "18"
+    wrongAnswer: "20"
+  - id: mathematics-033
+    question: "1/3 của 57 bằng bao nhiêu?"
+    correctAnswer: "19"
+    wrongAnswer: "21"
+  - id: mathematics-034
+    question: "1/4 của 80 bằng bao nhiêu?"
+    correctAnswer: "20"
+    wrongAnswer: "22"
+  - id: mathematics-035
+    question: "1/5 của 105 bằng bao nhiêu?"
+    correctAnswer: "21"
+    wrongAnswer: "23"
+  - id: mathematics-036
+    question: "1/2 của 44 bằng bao nhiêu?"
+    correctAnswer: "22"
+    wrongAnswer: "24"
+  - id: mathematics-037
+    question: "1/3 của 69 bằng bao nhiêu?"
+    correctAnswer: "23"
+    wrongAnswer: "25"
+  - id: mathematics-038
+    question: "1/4 của 96 bằng bao nhiêu?"
+    correctAnswer: "24"
+    wrongAnswer: "26"
+  - id: mathematics-039
+    question: "1/5 của 125 bằng bao nhiêu?"
+    correctAnswer: "25"
+    wrongAnswer: "27"
+  - id: mathematics-040
+    question: "1/2 của 52 bằng bao nhiêu?"
+    correctAnswer: "26"
+    wrongAnswer: "28"
+  - id: mathematics-041
+    question: "Tìm x: 3x + 4 = 13."
+    correctAnswer: "3"
+    wrongAnswer: "4"
+  - id: mathematics-042
+    question: "Tìm x: 4x + 5 = 21."
+    correctAnswer: "4"
+    wrongAnswer: "5"
+  - id: mathematics-043
+    question: "Tìm x: 5x + 6 = 31."
+    correctAnswer: "5"
+    wrongAnswer: "6"
+  - id: mathematics-044
+    question: "Tìm x: 2x + 7 = 19."
+    correctAnswer: "6"
+    wrongAnswer: "7"
+  - id: mathematics-045
+    question: "Tìm x: 3x + 8 = 29."
+    correctAnswer: "7"
+    wrongAnswer: "8"
+  - id: mathematics-046
+    question: "Tìm x: 4x + 9 = 41."
+    correctAnswer: "8"
+    wrongAnswer: "9"
+  - id: mathematics-047
+    question: "Tìm x: 5x + 3 = 48."
+    correctAnswer: "9"
+    wrongAnswer: "10"
+  - id: mathematics-048
+    question: "Tìm x: 2x + 4 = 24."
+    correctAnswer: "10"
+    wrongAnswer: "11"
+  - id: mathematics-049
+    question: "Tìm x: 3x + 5 = 11."
+    correctAnswer: "2"
+    wrongAnswer: "3"
+  - id: mathematics-050
+    question: "Tìm x: 4x + 6 = 18."
+    correctAnswer: "3"
+    wrongAnswer: "4"
+  - id: mathematics-051
+    question: "Tìm x: 5x + 7 = 27."
+    correctAnswer: "4"
+    wrongAnswer: "5"
+  - id: mathematics-052
+    question: "Tìm x: 2x + 8 = 18."
+    correctAnswer: "5"
+    wrongAnswer: "6"
+  - id: mathematics-053
+    question: "Tìm x: 3x + 9 = 27."
+    correctAnswer: "6"
+    wrongAnswer: "7"
+  - id: mathematics-054
+    question: "Tìm x: 4x + 3 = 31."
+    correctAnswer: "7"
+    wrongAnswer: "8"
+  - id: mathematics-055
+    question: "Tìm x: 5x + 4 = 44."
+    correctAnswer: "8"
+    wrongAnswer: "9"
+  - id: mathematics-056
+    question: "Tìm x: 2x + 5 = 23."
+    correctAnswer: "9"
+    wrongAnswer: "10"
+  - id: mathematics-057
+    question: "Tìm x: 3x + 6 = 36."
+    correctAnswer: "10"
+    wrongAnswer: "11"
+  - id: mathematics-058
+    question: "Tìm x: 4x + 7 = 15."
+    correctAnswer: "2"
+    wrongAnswer: "3"
+  - id: mathematics-059
+    question: "Tìm x: 5x + 8 = 23."
+    correctAnswer: "3"
+    wrongAnswer: "4"
+  - id: mathematics-060
+    question: "Tìm x: 2x + 9 = 17."
+    correctAnswer: "4"
+    wrongAnswer: "5"
+  - id: mathematics-061
+    question: "20% của 60 bằng bao nhiêu?"
+    correctAnswer: "12"
+    wrongAnswer: "17"
+  - id: mathematics-062
+    question: "25% của 80 bằng bao nhiêu?"
+    correctAnswer: "20"
+    wrongAnswer: "25"
+  - id: mathematics-063
+    question: "50% của 100 bằng bao nhiêu?"
+    correctAnswer: "50"
+    wrongAnswer: "55"
+  - id: mathematics-064
+    question: "10% của 120 bằng bao nhiêu?"
+    correctAnswer: "12"
+    wrongAnswer: "17"
+  - id: mathematics-065
+    question: "20% của 140 bằng bao nhiêu?"
+    correctAnswer: "28"
+    wrongAnswer: "33"
+  - id: mathematics-066
+    question: "25% của 160 bằng bao nhiêu?"
+    correctAnswer: "40"
+    wrongAnswer: "45"
+  - id: mathematics-067
+    question: "50% của 180 bằng bao nhiêu?"
+    correctAnswer: "90"
+    wrongAnswer: "95"
+  - id: mathematics-068
+    question: "10% của 200 bằng bao nhiêu?"
+    correctAnswer: "20"
+    wrongAnswer: "25"
+  - id: mathematics-069
+    question: "20% của 220 bằng bao nhiêu?"
+    correctAnswer: "44"
+    wrongAnswer: "49"
+  - id: mathematics-070
+    question: "25% của 240 bằng bao nhiêu?"
+    correctAnswer: "60"
+    wrongAnswer: "65"
+  - id: mathematics-071
+    question: "50% của 260 bằng bao nhiêu?"
+    correctAnswer: "130"
+    wrongAnswer: "135"
+  - id: mathematics-072
+    question: "10% của 280 bằng bao nhiêu?"
+    correctAnswer: "28"
+    wrongAnswer: "33"
+  - id: mathematics-073
+    question: "20% của 300 bằng bao nhiêu?"
+    correctAnswer: "60"
+    wrongAnswer: "65"
+  - id: mathematics-074
+    question: "25% của 320 bằng bao nhiêu?"
+    correctAnswer: "80"
+    wrongAnswer: "85"
+  - id: mathematics-075
+    question: "50% của 340 bằng bao nhiêu?"
+    correctAnswer: "170"
+    wrongAnswer: "175"
+  - id: mathematics-076
+    question: "10% của 360 bằng bao nhiêu?"
+    correctAnswer: "36"
+    wrongAnswer: "41"
+  - id: mathematics-077
+    question: "20% của 380 bằng bao nhiêu?"
+    correctAnswer: "76"
+    wrongAnswer: "81"
+  - id: mathematics-078
+    question: "25% của 400 bằng bao nhiêu?"
+    correctAnswer: "100"
+    wrongAnswer: "105"
+  - id: mathematics-079
+    question: "50% của 420 bằng bao nhiêu?"
+    correctAnswer: "210"
+    wrongAnswer: "215"
+  - id: mathematics-080
+    question: "10% của 440 bằng bao nhiêu?"
+    correctAnswer: "44"
+    wrongAnswer: "49"
+  - id: mathematics-081
+    question: "Áo giá 120 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "96"
+    wrongAnswer: "24"
+  - id: mathematics-082
+    question: "Áo giá 140 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "105"
+    wrongAnswer: "35"
+  - id: mathematics-083
+    question: "Áo giá 160 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "144"
+    wrongAnswer: "16"
+  - id: mathematics-084
+    question: "Áo giá 180 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "144"
+    wrongAnswer: "36"
+  - id: mathematics-085
+    question: "Áo giá 200 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "150"
+    wrongAnswer: "50"
+  - id: mathematics-086
+    question: "Áo giá 220 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "198"
+    wrongAnswer: "22"
+  - id: mathematics-087
+    question: "Áo giá 240 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "192"
+    wrongAnswer: "48"
+  - id: mathematics-088
+    question: "Áo giá 260 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "195"
+    wrongAnswer: "65"
+  - id: mathematics-089
+    question: "Áo giá 280 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "252"
+    wrongAnswer: "28"
+  - id: mathematics-090
+    question: "Áo giá 300 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "240"
+    wrongAnswer: "60"
+  - id: mathematics-091
+    question: "Áo giá 320 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "240"
+    wrongAnswer: "80"
+  - id: mathematics-092
+    question: "Áo giá 340 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "306"
+    wrongAnswer: "34"
+  - id: mathematics-093
+    question: "Áo giá 360 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "288"
+    wrongAnswer: "72"
+  - id: mathematics-094
+    question: "Áo giá 380 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "285"
+    wrongAnswer: "95"
+  - id: mathematics-095
+    question: "Áo giá 400 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "360"
+    wrongAnswer: "40"
+  - id: mathematics-096
+    question: "Áo giá 420 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "336"
+    wrongAnswer: "84"
+  - id: mathematics-097
+    question: "Áo giá 440 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "330"
+    wrongAnswer: "110"
+  - id: mathematics-098
+    question: "Áo giá 460 nghìn, giảm 10%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "414"
+    wrongAnswer: "46"
+  - id: mathematics-099
+    question: "Áo giá 480 nghìn, giảm 20%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "384"
+    wrongAnswer: "96"
+  - id: mathematics-100
+    question: "Áo giá 500 nghìn, giảm 25%. Cần trả bao nhiêu nghìn?"
+    correctAnswer: "375"
+    wrongAnswer: "125"
+  - id: mathematics-101
+    question: "Hình chữ nhật dài 5 cm, rộng 4 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "18"
+    wrongAnswer: "9"
+  - id: mathematics-102
+    question: "Hình chữ nhật dài 6 cm, rộng 5 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "22"
+    wrongAnswer: "11"
+  - id: mathematics-103
+    question: "Hình chữ nhật dài 7 cm, rộng 6 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "26"
+    wrongAnswer: "13"
+  - id: mathematics-104
+    question: "Hình chữ nhật dài 8 cm, rộng 7 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "30"
+    wrongAnswer: "15"
+  - id: mathematics-105
+    question: "Hình chữ nhật dài 9 cm, rộng 3 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "24"
+    wrongAnswer: "12"
+  - id: mathematics-106
+    question: "Hình chữ nhật dài 10 cm, rộng 4 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "28"
+    wrongAnswer: "14"
+  - id: mathematics-107
+    question: "Hình chữ nhật dài 11 cm, rộng 5 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "32"
+    wrongAnswer: "16"
+  - id: mathematics-108
+    question: "Hình chữ nhật dài 12 cm, rộng 6 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "36"
+    wrongAnswer: "18"
+  - id: mathematics-109
+    question: "Hình chữ nhật dài 13 cm, rộng 7 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "40"
+    wrongAnswer: "20"
+  - id: mathematics-110
+    question: "Hình chữ nhật dài 14 cm, rộng 3 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "34"
+    wrongAnswer: "17"
+  - id: mathematics-111
+    question: "Hình chữ nhật dài 15 cm, rộng 4 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "38"
+    wrongAnswer: "19"
+  - id: mathematics-112
+    question: "Hình chữ nhật dài 16 cm, rộng 5 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "42"
+    wrongAnswer: "21"
+  - id: mathematics-113
+    question: "Hình chữ nhật dài 17 cm, rộng 6 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "46"
+    wrongAnswer: "23"
+  - id: mathematics-114
+    question: "Hình chữ nhật dài 18 cm, rộng 7 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "50"
+    wrongAnswer: "25"
+  - id: mathematics-115
+    question: "Hình chữ nhật dài 19 cm, rộng 3 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "44"
+    wrongAnswer: "22"
+  - id: mathematics-116
+    question: "Hình chữ nhật dài 20 cm, rộng 4 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "48"
+    wrongAnswer: "24"
+  - id: mathematics-117
+    question: "Hình chữ nhật dài 21 cm, rộng 5 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "52"
+    wrongAnswer: "26"
+  - id: mathematics-118
+    question: "Hình chữ nhật dài 22 cm, rộng 6 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "56"
+    wrongAnswer: "28"
+  - id: mathematics-119
+    question: "Hình chữ nhật dài 23 cm, rộng 7 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "60"
+    wrongAnswer: "30"
+  - id: mathematics-120
+    question: "Hình chữ nhật dài 24 cm, rộng 3 cm. Chu vi bao nhiêu cm?"
+    correctAnswer: "54"
+    wrongAnswer: "27"
+  - id: mathematics-121
+    question: "Hình chữ nhật dài 4 cm, rộng 3 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "12"
+    wrongAnswer: "15"
+  - id: mathematics-122
+    question: "Hình chữ nhật dài 5 cm, rộng 4 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "20"
+    wrongAnswer: "24"
+  - id: mathematics-123
+    question: "Hình chữ nhật dài 6 cm, rộng 5 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "30"
+    wrongAnswer: "35"
+  - id: mathematics-124
+    question: "Hình chữ nhật dài 7 cm, rộng 2 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "14"
+    wrongAnswer: "16"
+  - id: mathematics-125
+    question: "Hình chữ nhật dài 8 cm, rộng 3 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "24"
+    wrongAnswer: "27"
+  - id: mathematics-126
+    question: "Hình chữ nhật dài 9 cm, rộng 4 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "36"
+    wrongAnswer: "40"
+  - id: mathematics-127
+    question: "Hình chữ nhật dài 10 cm, rộng 5 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "50"
+    wrongAnswer: "55"
+  - id: mathematics-128
+    question: "Hình chữ nhật dài 11 cm, rộng 2 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "22"
+    wrongAnswer: "24"
+  - id: mathematics-129
+    question: "Hình chữ nhật dài 12 cm, rộng 3 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "36"
+    wrongAnswer: "39"
+  - id: mathematics-130
+    question: "Hình chữ nhật dài 13 cm, rộng 4 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "52"
+    wrongAnswer: "56"
+  - id: mathematics-131
+    question: "Hình chữ nhật dài 14 cm, rộng 5 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "70"
+    wrongAnswer: "75"
+  - id: mathematics-132
+    question: "Hình chữ nhật dài 15 cm, rộng 2 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "30"
+    wrongAnswer: "32"
+  - id: mathematics-133
+    question: "Hình chữ nhật dài 16 cm, rộng 3 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "48"
+    wrongAnswer: "51"
+  - id: mathematics-134
+    question: "Hình chữ nhật dài 17 cm, rộng 4 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "68"
+    wrongAnswer: "72"
+  - id: mathematics-135
+    question: "Hình chữ nhật dài 18 cm, rộng 5 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "90"
+    wrongAnswer: "95"
+  - id: mathematics-136
+    question: "Hình chữ nhật dài 19 cm, rộng 2 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "38"
+    wrongAnswer: "40"
+  - id: mathematics-137
+    question: "Hình chữ nhật dài 20 cm, rộng 3 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "60"
+    wrongAnswer: "63"
+  - id: mathematics-138
+    question: "Hình chữ nhật dài 21 cm, rộng 4 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "84"
+    wrongAnswer: "88"
+  - id: mathematics-139
+    question: "Hình chữ nhật dài 22 cm, rộng 5 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "110"
+    wrongAnswer: "115"
+  - id: mathematics-140
+    question: "Hình chữ nhật dài 23 cm, rộng 2 cm. Diện tích bao nhiêu cm2?"
+    correctAnswer: "46"
+    wrongAnswer: "48"
+  - id: mathematics-141
+    question: "Số tiếp theo: 3, 6, 9, 12, ...?"
+    correctAnswer: "15"
+    wrongAnswer: "18"
+  - id: mathematics-142
+    question: "Số tiếp theo: 4, 8, 12, 16, ...?"
+    correctAnswer: "20"
+    wrongAnswer: "24"
+  - id: mathematics-143
+    question: "Số tiếp theo: 5, 10, 15, 20, ...?"
+    correctAnswer: "25"
+    wrongAnswer: "30"
+  - id: mathematics-144
+    question: "Số tiếp theo: 6, 8, 10, 12, ...?"
+    correctAnswer: "14"
+    wrongAnswer: "16"
+  - id: mathematics-145
+    question: "Số tiếp theo: 7, 10, 13, 16, ...?"
+    correctAnswer: "19"
+    wrongAnswer: "22"
+  - id: mathematics-146
+    question: "Số tiếp theo: 8, 12, 16, 20, ...?"
+    correctAnswer: "24"
+    wrongAnswer: "28"
+  - id: mathematics-147
+    question: "Số tiếp theo: 9, 14, 19, 24, ...?"
+    correctAnswer: "29"
+    wrongAnswer: "34"
+  - id: mathematics-148
+    question: "Số tiếp theo: 10, 12, 14, 16, ...?"
+    correctAnswer: "18"
+    wrongAnswer: "20"
+  - id: mathematics-149
+    question: "Số tiếp theo: 11, 14, 17, 20, ...?"
+    correctAnswer: "23"
+    wrongAnswer: "26"
+  - id: mathematics-150
+    question: "Số tiếp theo: 12, 16, 20, 24, ...?"
+    correctAnswer: "28"
+    wrongAnswer: "32"
+  - id: mathematics-151
+    question: "Số tiếp theo: 13, 18, 23, 28, ...?"
+    correctAnswer: "33"
+    wrongAnswer: "38"
+  - id: mathematics-152
+    question: "Số tiếp theo: 14, 16, 18, 20, ...?"
+    correctAnswer: "22"
+    wrongAnswer: "24"
+  - id: mathematics-153
+    question: "Số tiếp theo: 15, 18, 21, 24, ...?"
+    correctAnswer: "27"
+    wrongAnswer: "30"
+  - id: mathematics-154
+    question: "Số tiếp theo: 16, 20, 24, 28, ...?"
+    correctAnswer: "32"
+    wrongAnswer: "36"
+  - id: mathematics-155
+    question: "Số tiếp theo: 17, 22, 27, 32, ...?"
+    correctAnswer: "37"
+    wrongAnswer: "42"
+  - id: mathematics-156
+    question: "Số tiếp theo: 18, 20, 22, 24, ...?"
+    correctAnswer: "26"
+    wrongAnswer: "28"
+  - id: mathematics-157
+    question: "Số tiếp theo: 19, 22, 25, 28, ...?"
+    correctAnswer: "31"
+    wrongAnswer: "34"
+  - id: mathematics-158
+    question: "Số tiếp theo: 20, 24, 28, 32, ...?"
+    correctAnswer: "36"
+    wrongAnswer: "40"
+  - id: mathematics-159
+    question: "Số tiếp theo: 21, 26, 31, 36, ...?"
+    correctAnswer: "41"
+    wrongAnswer: "46"
+  - id: mathematics-160
+    question: "Số tiếp theo: 22, 24, 26, 28, ...?"
+    correctAnswer: "30"
+    wrongAnswer: "32"
+  - id: mathematics-161
+    question: "Trung bình cộng của 6, 9, 12 là bao nhiêu?"
+    correctAnswer: "9"
+    wrongAnswer: "10"
+  - id: mathematics-162
+    question: "Trung bình cộng của 6, 10, 14 là bao nhiêu?"
+    correctAnswer: "10"
+    wrongAnswer: "11"
+  - id: mathematics-163
+    question: "Trung bình cộng của 6, 11, 16 là bao nhiêu?"
+    correctAnswer: "11"
+    wrongAnswer: "12"
+  - id: mathematics-164
+    question: "Trung bình cộng của 10, 12, 14 là bao nhiêu?"
+    correctAnswer: "12"
+    wrongAnswer: "13"
+  - id: mathematics-165
+    question: "Trung bình cộng của 10, 13, 16 là bao nhiêu?"
+    correctAnswer: "13"
+    wrongAnswer: "14"
+  - id: mathematics-166
+    question: "Trung bình cộng của 10, 14, 18 là bao nhiêu?"
+    correctAnswer: "14"
+    wrongAnswer: "15"
+  - id: mathematics-167
+    question: "Trung bình cộng của 10, 15, 20 là bao nhiêu?"
+    correctAnswer: "15"
+    wrongAnswer: "16"
+  - id: mathematics-168
+    question: "Trung bình cộng của 14, 16, 18 là bao nhiêu?"
+    correctAnswer: "16"
+    wrongAnswer: "17"
+  - id: mathematics-169
+    question: "Trung bình cộng của 14, 17, 20 là bao nhiêu?"
+    correctAnswer: "17"
+    wrongAnswer: "18"
+  - id: mathematics-170
+    question: "Trung bình cộng của 14, 18, 22 là bao nhiêu?"
+    correctAnswer: "18"
+    wrongAnswer: "19"
+  - id: mathematics-171
+    question: "Trung bình cộng của 14, 19, 24 là bao nhiêu?"
+    correctAnswer: "19"
+    wrongAnswer: "20"
+  - id: mathematics-172
+    question: "Trung bình cộng của 18, 20, 22 là bao nhiêu?"
+    correctAnswer: "20"
+    wrongAnswer: "21"
+  - id: mathematics-173
+    question: "Trung bình cộng của 18, 21, 24 là bao nhiêu?"
+    correctAnswer: "21"
+    wrongAnswer: "22"
+  - id: mathematics-174
+    question: "Trung bình cộng của 18, 22, 26 là bao nhiêu?"
+    correctAnswer: "22"
+    wrongAnswer: "23"
+  - id: mathematics-175
+    question: "Trung bình cộng của 18, 23, 28 là bao nhiêu?"
+    correctAnswer: "23"
+    wrongAnswer: "24"
+  - id: mathematics-176
+    question: "Trung bình cộng của 22, 24, 26 là bao nhiêu?"
+    correctAnswer: "24"
+    wrongAnswer: "25"
+  - id: mathematics-177
+    question: "Trung bình cộng của 22, 25, 28 là bao nhiêu?"
+    correctAnswer: "25"
+    wrongAnswer: "26"
+  - id: mathematics-178
+    question: "Trung bình cộng của 22, 26, 30 là bao nhiêu?"
+    correctAnswer: "26"
+    wrongAnswer: "27"
+  - id: mathematics-179
+    question: "Trung bình cộng của 22, 27, 32 là bao nhiêu?"
+    correctAnswer: "27"
+    wrongAnswer: "28"
+  - id: mathematics-180
+    question: "Trung bình cộng của 26, 28, 30 là bao nhiêu?"
+    correctAnswer: "28"
+    wrongAnswer: "29"
+  - id: mathematics-181
+    question: "Mua 3 bút, mỗi bút 4 nghìn. Trả 55 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "43"
+    wrongAnswer: "51"
+  - id: mathematics-182
+    question: "Mua 4 bút, mỗi bút 5 nghìn. Trả 60 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "40"
+    wrongAnswer: "55"
+  - id: mathematics-183
+    question: "Mua 5 bút, mỗi bút 6 nghìn. Trả 65 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "35"
+    wrongAnswer: "59"
+  - id: mathematics-184
+    question: "Mua 2 bút, mỗi bút 7 nghìn. Trả 70 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "56"
+    wrongAnswer: "63"
+  - id: mathematics-185
+    question: "Mua 3 bút, mỗi bút 8 nghìn. Trả 75 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "51"
+    wrongAnswer: "67"
+  - id: mathematics-186
+    question: "Mua 4 bút, mỗi bút 3 nghìn. Trả 80 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "68"
+    wrongAnswer: "77"
+  - id: mathematics-187
+    question: "Mua 5 bút, mỗi bút 4 nghìn. Trả 85 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "65"
+    wrongAnswer: "81"
+  - id: mathematics-188
+    question: "Mua 2 bút, mỗi bút 5 nghìn. Trả 90 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "80"
+    wrongAnswer: "85"
+  - id: mathematics-189
+    question: "Mua 3 bút, mỗi bút 6 nghìn. Trả 95 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "77"
+    wrongAnswer: "89"
+  - id: mathematics-190
+    question: "Mua 4 bút, mỗi bút 7 nghìn. Trả 100 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "72"
+    wrongAnswer: "93"
+  - id: mathematics-191
+    question: "Mua 5 bút, mỗi bút 8 nghìn. Trả 105 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "65"
+    wrongAnswer: "97"
+  - id: mathematics-192
+    question: "Mua 2 bút, mỗi bút 3 nghìn. Trả 110 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "104"
+    wrongAnswer: "107"
+  - id: mathematics-193
+    question: "Mua 3 bút, mỗi bút 4 nghìn. Trả 115 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "103"
+    wrongAnswer: "111"
+  - id: mathematics-194
+    question: "Mua 4 bút, mỗi bút 5 nghìn. Trả 120 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "100"
+    wrongAnswer: "115"
+  - id: mathematics-195
+    question: "Mua 5 bút, mỗi bút 6 nghìn. Trả 125 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "95"
+    wrongAnswer: "119"
+  - id: mathematics-196
+    question: "Mua 2 bút, mỗi bút 7 nghìn. Trả 130 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "116"
+    wrongAnswer: "123"
+  - id: mathematics-197
+    question: "Mua 3 bút, mỗi bút 8 nghìn. Trả 135 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "111"
+    wrongAnswer: "127"
+  - id: mathematics-198
+    question: "Mua 4 bút, mỗi bút 3 nghìn. Trả 140 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "128"
+    wrongAnswer: "137"
+  - id: mathematics-199
+    question: "Mua 5 bút, mỗi bút 4 nghìn. Trả 145 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "125"
+    wrongAnswer: "141"
+  - id: mathematics-200
+    question: "Mua 2 bút, mỗi bút 5 nghìn. Trả 150 nghìn, nhận lại bao nhiêu nghìn?"
+    correctAnswer: "140"
+    wrongAnswer: "145"
